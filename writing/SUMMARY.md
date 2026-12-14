@@ -45,6 +45,21 @@ Email writing practice, 180+ words, 30 minutes each. Goal: band 9.0.
 | 7 | Vague details | *exercise more*, *right away* | numbers, days and times |
 | 8 | Spelling | *verry*, *ofcourse*, *ussually* | *very*, *of course*, *usually* |
 
+## Grammar mistakes by frequency (Tasks 01–05)
+
+| Rank | Grammar point | Tasks | Examples |
+|---|---|---|---|
+| 1 | Plural nouns (*-s*) | 5/5 | *one of the top model*, *our guest* (many), *3 month*, *every weeks*, *here are some information* |
+| 2 | Verb form after another word | 5/5 | *suggest you to be*, *would love taking*, *can started*, *letting us helding*, *is offer* |
+| 3 | Run-on sentences (comma splices) | 5/5 | 3+ ideas joined with commas |
+| 4 | Subject–verb agreement | 4/5 | *it have*, *it come*, *most of them is*, *you loves*, *a centre that open* |
+| 5 | Tense | 4/5 | *the food is bad* (last weekend), *we have a talk yesterday*, *if I got accepted* |
+| 6 | Missing *be* | 4/5 | *hope you interested*, *our guest not too please*, *the team just me and you*, *you not gonna have* |
+| 7 | Word form | 4/5 | *proper/properly*, *exciting/excited*, *complain/complaint*, *made me concern* |
+| 8 | *a / an* / missing article | 3/5 | *a electric*, *a office*, *a IELTS*, *go with documentary* |
+
+**Why:** Vietnamese verbs never change form, nouns have no plural *-s*, there are no articles, tense is shown with words like *đã* / *sẽ* instead of verb endings, and adjectives need no *to be* (*tôi vui* = "I am happy"). Every mistake above comes from one of these differences.
+
 ## Tone guide
 
 | Reader | Greeting | Sign-off | Contractions |
