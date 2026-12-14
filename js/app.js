@@ -37,6 +37,11 @@
     return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
   }
   function topic(id) { return bank.topic[id]; }
+  // Both books have a "Unit 1", so name the book wherever units from both can appear together.
+  function topicName(id) {
+    var t = bank.topic[id];
+    return t.track === 'course' ? (t.band === 6 ? 'Int 3 · ' : 'Int 2 · ') + t.title : t.title;
+  }
   function levelName(l) { return E.LEVEL_NAMES[l]; }
   function bandParts(t) {
     var p = t.bandLabel.split(' · ');
@@ -130,6 +135,7 @@
     if (h === 'practice' && session) return renderSession();
     if (h !== 'practice' && session) endSession(false);
     if (h === 'results' && lastSummary) return renderSummary();
+    if (h === 'cram') return renderCram();
     var m = /^lesson-(.+)$/.exec(h);
     if (m && bank.topic[m[1]]) return renderLesson(m[1]);
     renderMap();
@@ -204,6 +210,8 @@
       '</div><p class="plan-note">Focus today: <strong>' + focusNames.join('</strong> and <strong>') + '</strong>.</p></div>' +
       '<div class="cta-row"><button class="btn btn-mark btn-xl" data-act="start-main">Start session</button>' +
       '<button class="btn" data-act="review"' + (reviewCount ? '' : ' disabled') + '>Review mistakes <span class="count">' + reviewCount + '</span></button></div>' +
+      (track === 'course' ? '<div class="cta-row exam-row"><button class="btn" data-act="exam">Mock test · 60 questions, all units</button>' +
+        '<a class="btn" href="#cram">Revision sheet</a></div>' : '') +
       '</section>';
 
     html += '<section class="suggest" aria-labelledby="sug-h"><div class="section-head"><h2 id="sug-h">Suggested next</h2>' +
@@ -410,7 +418,7 @@
     var p = item.phase;
     var t = item.kind === 'lesson' ? topic(item.topic) : topic(item.view.q.topic);
     var phaseLabel = s.mode === 'topic' ? 'Topic practice' : s.mode === 'review' ? 'Review mistakes' : p.label;
-    var total = s.mode === 'topic' ? s.target : s.mode === 'review' ? s.queue.length : null;
+    var total = s.mode === 'topic' || s.mode === 'exam' ? s.target : s.mode === 'review' ? s.queue.length : null;
 
     var html = '<div class="sbar" role="region" aria-label="Session status">' +
       '<button class="btn" data-act="end">End</button>' +
@@ -461,7 +469,7 @@
     var html = '<article class="slab qcard" aria-labelledby="q-prompt"><div class="qtop">' +
       '<span class="qkind">' + kindLabel(q) + '</span>' +
       (item.isReview ? '<span class="review-tag">Review of an old mistake</span>' : '') +
-      '<span class="qtopic">' + esc(topic(q.topic).title) + '</span></div>';
+      '<span class="qtopic">' + esc(topicName(q.topic)) + '</span></div>';
 
     var wholeSentence = q.kind === 'correct' || (q.kind === 'choose' && q.prompt.indexOf('___') < 0 && !q.label);
     var correctAns = q.kind === 'type' ? v.answer : v.options[v.answer];
@@ -557,6 +565,37 @@
     announce(t.title + ' is now mastered.');
   }
 
+  /* ---------- revision sheet: every coursebook unit on one page ---------- */
+  function renderCram() {
+    setTrack('course');
+    var units = E.trackTopics(bank, 'course');
+    var html = masthead() + '<a class="btn btn-ghost back" href="#map">← Home</a>' +
+      '<article class="cram"><header class="lesson-head"><h1>Revision sheet</h1>' +
+      '<p class="lesson-vi">Grammar, phrases and vocabulary for all ' + units.length + ' units. Tap a unit name to practise it.</p>' +
+      '<nav class="cram-nav" aria-label="Units">' + units.map(function (t) {
+        return '<a href="#u-' + esc(t.id) + '" data-jump="u-' + esc(t.id) + '">' + esc(t.title.split(' · ')[0]) + (t.band === 6 ? ' (I3)' : ' (I2)') + '</a>';
+      }).join('') + '</nav>' +
+      '<div class="cta-row no-print"><button class="btn" data-act="print">Print / save as PDF</button></div></header>';
+    var lastBand = 0;
+    units.forEach(function (t) {
+      if (t.band !== lastBand) { lastBand = t.band; html += '<h2 class="cram-band">' + esc(t.bandLabel) + '</h2>'; }
+      html += '<section class="cram-unit" id="u-' + esc(t.id) + '"><h3><a href="#lesson-' + esc(t.id) + '">' + esc(t.title) + '</a></h3>' +
+        '<p class="lesson-gram">' + esc(t.grammar || '') + '</p>' +
+        '<p>' + esc(t.rule) + '</p>' + t.formula.map(chips).join('') +
+        '<p class="cram-ex"><span class="bad">✗ ' + esc(t.wrong.text) + '</span><span class="good">✓ ' + esc(t.right.text) + '</span></p>' +
+        '<p class="cram-tip"><b>Tip:</b> ' + esc(t.tip) + '</p>';
+      if (t.say && t.say.length) html += '<ul class="cram-say">' + t.say.map(function (g) {
+        return '<li><b>' + esc(g.label) + ':</b> ' + g.phrases.map(esc).join(' · ') + '</li>';
+      }).join('') + '</ul>';
+      if (t.words && t.words.length) html += '<table class="cram-words"><tbody>' + t.words.map(function (w) {
+        return '<tr><th>' + esc(w.en) + (w.pos ? ' <small>' + esc(w.pos) + '</small>' : '') + '</th><td lang="vi">' + esc(w.vi) + '</td></tr>';
+      }).join('') + '</tbody></table>';
+      html += '</section>';
+    });
+    app.innerHTML = html + '</article>';
+    window.scrollTo(0, 0);
+  }
+
   /* ---------- summary ---------- */
   function renderSummary() {
     var sm = lastSummary, d = sm.data;
@@ -567,19 +606,28 @@
       '<div class="stat"><dt>right</dt><dd>' + (d.answered ? pct(d.accuracy) : '–') + '</dd></div>' +
       '<div class="stat"><dt>topics</dt><dd>' + Object.keys(d.topics).length + '</dd></div></dl>';
 
-    if (d.changes.length) {
+    var tids = Object.keys(d.topics);
+    if (sm.mode === 'exam') tids.sort(function (a, b) {
+      return d.topics[a].correct / d.topics[a].answered - d.topics[b].correct / d.topics[b].answered;
+    });
+    if (sm.mode === 'exam' && d.answered) {
+      var weakU = tids.filter(function (id) { return d.topics[id].correct < d.topics[id].answered; }).slice(0, 3);
+      html += '<p class="exam-note">' + (weakU.length
+        ? 'Study these first (weakest first): ' + weakU.map(function (id) { return '<a href="#lesson-' + esc(id) + '">' + esc(topicName(id)) + '</a>'; }).join(', ') + '.'
+        : 'Every unit right. Well done!') + '</p>';
+    }
+    if (d.changes.length && sm.mode !== 'exam') {
       html += '<div class="slab"><h2 class="box-title">Level changes</h2><ul class="list">' + d.changes.map(function (c) {
         var up = c.to > c.from;
-        return '<li><span>' + esc(topic(c.topic).title) + '</span><span class="up">' + levelName(c.from) + ' → ' + levelName(c.to) +
+        return '<li><span>' + esc(topicName(c.topic)) + '</span><span class="up">' + levelName(c.from) + ' → ' + levelName(c.to) +
           (up ? ' ▲' : ', needs a refresh') + '</span></li>';
       }).join('') + '</ul></div>';
     }
 
-    var tids = Object.keys(d.topics);
     if (tids.length) {
-      html += '<div class="slab"><h2 class="box-title">Topics practised</h2><ul class="list">' + tids.map(function (id) {
+      html += '<div class="slab"><h2 class="box-title">' + (sm.mode === 'exam' ? 'Score per unit (weakest first)' : 'Topics practised') + '</h2><ul class="list">' + tids.map(function (id) {
         var x = d.topics[id];
-        return '<li><a href="#lesson-' + esc(id) + '">' + esc(topic(id).title) + '</a><span class="acc">' + x.correct + '/' + x.answered + '</span></li>';
+        return '<li><a href="#lesson-' + esc(id) + '">' + esc(topicName(id)) + '</a><span class="acc">' + x.correct + '/' + x.answered + '</span></li>';
       }).join('') + '</ul></div>';
     }
 
@@ -595,6 +643,7 @@
 
     html += '<div class="cta-row">';
     if (sm.mode === 'main') html += '<button class="btn btn-mark btn-xl" data-act="extend">Add another round</button>';
+    if (sm.mode === 'exam') html += '<button class="btn btn-mark btn-xl" data-act="exam">New mock test</button>';
     if (sm.mode === 'topic') html += '<button class="btn btn-mark btn-xl" data-act="start-topic" data-topic="' + esc(sm.topic) + '">Practise again</button>';
     if (E.reviewList(state, Date.now(), false).length && sm.mode !== 'review') html += '<button class="btn" data-act="review">Review mistakes</button>';
     html += '<a class="btn" href="#map">Back to topic map</a></div></section>';
@@ -604,6 +653,13 @@
 
   /* ---------- events ---------- */
   app.addEventListener('click', function (e) {
+    var jump = e.target.closest('[data-jump]');
+    if (jump) {
+      e.preventDefault();
+      var target = document.getElementById(jump.getAttribute('data-jump'));
+      if (target) target.scrollIntoView();
+      return;
+    }
     var el = e.target.closest('[data-act], [data-opt]');
     if (!el) return;
     if (el.hasAttribute('data-opt')) { submitAnswer(Number(el.getAttribute('data-opt'))); return; }
@@ -613,6 +669,8 @@
     else if (act === 'start-main') startSession({ mode: 'main', track: track });
     else if (act === 'track') { setTrack(el.getAttribute('data-track')); renderMap(); }
     else if (act === 'review') startSession({ mode: 'review' });
+    else if (act === 'exam') startSession({ mode: 'exam', track: 'course', count: 60 });
+    else if (act === 'print') window.print();
     else if (act === 'start-topic') startSession({ mode: 'topic', topic: el.getAttribute('data-topic') });
     else if (act === 'lesson-done') { ui.item = session.continueAfterLesson(); ui.answered = false; renderSession(); window.scrollTo(0, 0); }
     else if (act === 'next') advance();

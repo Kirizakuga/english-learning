@@ -369,6 +369,11 @@
     } else if (this.mode === 'review') {
       this.queue = reviewList(state, this.clock(), false).slice(0, opts.count || 30);
       this.phases = [{ key: 'review', label: 'Review', count: this.queue.length }];
+    } else if (this.mode === 'exam') {
+      // Mock test: the same number of questions from every topic in the track, in shuffled rounds.
+      this.target = opts.count || 60;
+      this.phases = [{ key: 'exam', label: 'Mock test', count: this.target }];
+      this.examOrder = [];
     } else if (this.mode === 'mixed') {
       this.phases = [{ key: 'mixed', label: 'Mixed', count: opts.count || 300 }];
       this.focus = weakest(state, bank, 2, this.track).map(function (w) { return w.id; });
@@ -547,6 +552,10 @@
       var pools = order.map(function (id) { return this.bank.byTopic[id]; }, this);
       pools.push(this.topicPool(this.mixedTopics()), all);
       q = this.pickChain(pools, MIXED_GAP, false);
+    } else if (p.key === 'exam') {
+      if (!this.examOrder.length) this.examOrder = shuffle(this.topics.map(function (t) { return t.id; }), this.rng);
+      var tid = this.examOrder.shift();
+      q = this.pickChain([this.bank.byTopic[tid], all], MIXED_GAP, false);
     } else if (p.key === 'mixed') {
       q = this.pickChain([this.topicPool(this.mixedTopics()), all], MIXED_GAP, false);
     } else if (p.key === 'boss') {

@@ -250,4 +250,16 @@ test('coursebook: every glossary word has meaning questions both ways', () => {
   });
 });
 
+test('mock test: 60 questions, every coursebook unit 4 times, no frame repeats', () => {
+  const rng = E.mulberry32(77), clock = fakeClock(Date.UTC(2026, 0, 10), 9000);
+  const s = new E.Session(bank, E.emptyState(), { mode: 'exam', track: 'course', count: 60, clock, rng });
+  run(s, 80, clock, rng, 0.6);
+  assert.strictEqual(s.history.length, 60);
+  checkSession(s, E.MIXED_GAP);
+  const per = {};
+  s.history.forEach(h => { per[h.topic] = (per[h.topic] || 0) + 1; });
+  assert.strictEqual(Object.keys(per).length, 15);
+  Object.values(per).forEach(n => assert.strictEqual(n, 4));
+});
+
 console.log(`\n${passed} passed`);

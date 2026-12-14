@@ -365,14 +365,42 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+/* mock test + revision sheet */
+.exam-row { margin-top: -16px; }
+.exam-note { font-size: 1.0625rem; }
+.exam-note a { color: var(--accent); }
+.cram { display: grid; gap: 28px; }
+.cram-nav { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.cram-nav a { font-size: .875rem; padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px; text-decoration: none; min-height: 36px; display: inline-flex; align-items: center; }
+.cram-band { padding-bottom: 8px; border-bottom: 1px solid var(--ink); margin-top: 12px; }
+.cram-unit { display: grid; gap: 12px; padding-bottom: 28px; border-bottom: 1px solid var(--line); scroll-margin-top: 16px; }
+.cram-unit h3 { font-size: 1.25rem; }
+.cram-unit h3 a { text-decoration: none; }
+.cram-unit .formula .chip { font-size: .9375rem; padding: 6px 10px; }
+.cram-ex { display: grid; gap: 2px; }
+.cram-ex .bad { color: var(--bad); text-decoration: line-through; text-decoration-color: var(--bad); }
+.cram-ex .good { color: var(--ok); font-weight: 500; }
+.cram-tip { background: var(--panel); padding: 10px 14px; border-radius: 8px; }
+.cram-say { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: .9375rem; }
+.cram-words { width: 100%; border-collapse: collapse; font-size: .9375rem; }
+.cram-words th, .cram-words td { text-align: left; vertical-align: top; padding: 5px 8px 5px 0; border-bottom: 1px solid var(--line); }
+.cram-words th { font-weight: 500; width: 48%; }
+.cram-words th small { color: var(--faint); font-weight: 400; }
+.cram-words td { color: var(--muted); }
+@media print {
+  .masthead, .back, .no-print, .cram-nav, .foot { display: none !important; }
+  body { background: #fff; color: #000; }
+  .cram-unit { break-inside: auto; }
+  .cram-words tr { break-inside: avoid; }
+}
 </style>
 </head>
 <body>
 <main id="app" aria-live="off"></main>
 <div id="announcer" class="sr-only" aria-live="polite"></div>
-<script src="js/engine.js?v=20261214-1"></script>
-<script src="js/store.js?v=20261214-1"></script>
-<script src="js/sync.js?v=20261214-1"></script>
-<script src="js/app.js?v=20261214-1"></script>
+<script src="js/engine.js?v=20261214-3"></script>
+<script src="js/store.js?v=20261214-3"></script>
+<script src="js/sync.js?v=20261214-3"></script>
+<script src="js/app.js?v=20261214-3"></script>
 </body>
 </html>
