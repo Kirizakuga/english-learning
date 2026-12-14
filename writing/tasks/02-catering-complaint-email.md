@@ -53,3 +53,33 @@ You should spend no more than 30 minutes on this task.
 ## My answers
 
 <!-- Paste each attempt below with its date. -->
+
+### Attempt 1 (2026-12-14), 263 words
+
+> Dear Sir D,
+> Thank you for letting us helding a business conference at your hotel, however, there are some several things that make our guest concern about your service quality, espicially for the catering services.
+>
+> First of all, the food is not well-prepared enough, some of the meat are so rare that we can barely extract the remain blood out of it, not sauce, but blood, and our guest not too please about that because most of them is elderly and need a more properly food menu, which i have mentioned when we briefing at the restaurant. Also, some of the food seems too salty or too pale, which made me deeply concern about what our guest are eating, hope you take that serious because it's very important.
+>
+> Secondly, the waiter's attitude is not properly for a customer service, when we notice the staff about our concern toward the food quality, he/she said that they will take our complain to the main chef, but we barely wait about 2 hours and literally no one go out and deal with this problem, so that affected us so badly that some of the guest leave their table in the middle of the event, which lower our image in the guest's eye.
+>
+> Because all of that problem that we got, we may request a properly solution from your hotel, for example 50% off for our next deal if you promise to us that you wil deal all of those thing and improve overall's hotel quality, so we can consider a next deal together.
+>
+> Best regard,
+> hieu
+
+**Estimated band: 6.0** (up from 5.5 on Task 01)
+
+| Criterion | Band | Main reason |
+|---|---|---|
+| Task achievement | 6.0 | Strong, specific problems and impact; purpose is unclear and the request is weak |
+| Coherence and cohesion | 6.0 | Good paragraphing and linkers (*First of all*, *Secondly*); sentences still run on |
+| Vocabulary | 6.0 | Vivid details; *properly*/*proper* and *complain*/*complaint* mixed up |
+| Grammar | 5.5 | Present tense used for a past event; subject–verb agreement |
+
+**Fix next time:**
+1. The event is finished, so use the **past tense**: *the food was*, *we waited*, *guests left*.
+2. Adjective vs adverb: *a **proper** menu* (noun) vs *cooked **properly*** (verb).
+3. Open with the purpose: who, which event, which date, and that you are complaining.
+4. Make a direct, specific request with a deadline (*a 30% refund on the catering bill, within 7 days*).
+5. Formal sign-off: *Yours sincerely,* (when you know the name) or *Yours faithfully,* then your full name.
