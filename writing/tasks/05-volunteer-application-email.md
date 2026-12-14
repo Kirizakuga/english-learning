@@ -60,3 +60,36 @@ Also check that you:
 ## My answers
 
 <!-- Paste each attempt below with its date. -->
+
+### Attempt 1 (2026-12-14), 252 words
+
+> Dear Sir D,
+>
+> My name is Le Quan Hieu, I'm currently a sophomore at Post and Technology Institute of Telecommunication. I recently saw an advertisement from your organization, looking for a voluntary position and I'm very excticed to apply for it. Here are some information about me:
+>
+> I'm majoring in Information Technology and I usually do some research about technology in my spare time, so consider it as my interest. I have a IELTS certificate with the grade of 6.5 on 2024, I have skill on various of things related to technology, videography, and teamworking. I'm used to be a freelancer last year with my main job is bug bounty, which i search for vulnerbility from different pages, report them and get paid by that.
+>
+> If I got accepted in, I could do jobs that require high tech skill like make a website for your organization or helping on continue develop it further. I also have a camera so I can take some photographs as well.
+>
+> About the time that I can start, I can started to work right away when I got accepted, I'm about to have my summer break so I got plenty of time to try on this position. And also i have one question for the position that I'm applying for that do I have to go out casually? Because I don't ussually do it, so I want to hang out more, it would be nice if we have time together outside with other volunteers.
+>
+> Best regards,
+> hieu
+
+**Estimated band: 6.0** (up from 5.5)
+
+| Criterion | Band | Main reason |
+|---|---|---|
+| Task achievement | 6.0 | All 5 points covered; availability is vague, the question is unclear, and the greeting and sign-off are too informal |
+| Coherence and cohesion | 6.5 | One paragraph per point; longest sentence is 36 words (down from 60+) |
+| Vocabulary | 6.0 | Good specific details (*bug bounty*, *sophomore*); some wrong word forms |
+| Grammar | 5.5 | Conditionals (*If I got accepted*), *used to*, *a/an* |
+
+**Goals from Task 04:** shorter sentences ✅ · no *gonna* ✅ · *I'm* ✅ · *-s after it* ✅ · *I* ❌ once (*which i search*) and in the name *hieu*
+
+**Fix next time:**
+1. Future conditional: *If I **am** accepted, I **will / could**…*. Not *If I got*.
+2. *I **used to** work as a freelancer* (past habit). *I'm used to* means "I'm familiar with".
+3. *a/an* goes by sound: ***an** IELTS certificate* (the word starts with the sound "eye").
+4. Availability needs days and times.
+5. Formal letter to an unknown reader: *Dear Sir or Madam,* … *Yours faithfully,* then your full name.
