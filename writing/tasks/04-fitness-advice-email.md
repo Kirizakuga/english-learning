@@ -78,7 +78,7 @@ Also check that you:
 | Criterion | Band | Main reason |
 |---|---|---|
 | Task achievement | 6.0 | All 3 areas covered; good gym details, but the exercise advice is vague ("exercise more") |
-| Coherence and cohesion | 5.5 | Paragraph 2 is one 80-word sentence; exercise and gym are mixed together in paragraph 3 |
+| Coherence and cohesion | 5.5 | Two sentences are 60+ words long; exercise and gym are mixed together in paragraph 3 |
 | Vocabulary | 6.0 | Good attempts (*rotate the menu*, *bundle*); *gonna*, *Gymnastic Center*, *sale off* |
 | Grammar | 5.0 | Run-on sentences, missing verbs, *suggest you to*, *gonna* (×3) |
 
