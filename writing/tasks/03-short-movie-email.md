@@ -73,7 +73,7 @@ You should spend no more than 30 minutes on this task.
 | Vocabulary | 6.0 | Natural, informal tone; *exciting*/*excited* and *SFX* misused |
 | Grammar | 5.5 | Verb patterns (*suggest*, *would love*, *had better*) and the same old errors |
 
-**Mistakes repeated in all 3 tasks:** *i* → *I*, *Im* → *I'm*, *ofcourse* → *of course*, *it have* → *it has*.
+**Mistakes that keep coming back:** *i* → *I* (all 3 tasks); *Im* → *I'm*, *ofcourse* → *of course*, *it have* → *it has* (Tasks 01 and 03).
 
 **Fix next time:**
 1. Verb patterns: *I suggest **that you be** / I suggest **we film***, *I'd love **to take***, *we'd better **film***.
