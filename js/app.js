@@ -13,6 +13,13 @@
   var REDUCED = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   var bank = null, state = null;
+  var track = Store.getPref('track') === 'course' ? 'course' : 'ielts';   // which map is shown
+  var TRACKS = {
+    ielts: { name: 'IELTS grammar', bands: [1, 2, 3, 4], unit: 'topics' },
+    course: { name: 'Coursebook', bands: [5, 6], unit: 'units' }
+  };
+  function setTrack(t) { track = t === 'course' ? 'course' : 'ielts'; Store.setPref('track', track); }
+  function kindLabel(q) { return q.label || KIND_LABEL[q.kind]; }
   var session = null;      // active E.Session
   var ui = {};             // practice screen state
   var lastSummary = null;
@@ -84,7 +91,7 @@
     app.innerHTML =
       '<div class="loading"><div class="loading-inner">' + brand() +
       '<div class="bar" role="progressbar" aria-label="Loading questions"><span></span></div>' +
-      '<p>Loading 5,407 questions…</p></div></div>';
+      '<p>Loading the question bank…</p></div></div>';
   }
 
   function renderError(err) {
@@ -165,19 +172,29 @@
   /* ---------- topic map ---------- */
   function renderMap() {
     var now = Date.now();
-    var mastered = bank.topics.filter(function (t) { return E.levelOf(state, t.id) === 3; }).length;
+    var tr = TRACKS[track], topics = E.trackTopics(bank, track);
+    var inTrack = {};
+    topics.forEach(function (t) { inTrack[t.id] = 1; });
+    var mastered = topics.filter(function (t) { return E.levelOf(state, t.id) === 3; }).length;
     var reviewCount = E.reviewList(state, now, false).length;
-    var dueCount = E.reviewList(state, now, true).length;
-    var weak = E.weakest(state, bank, 3);
+    var dueCount = E.reviewList(state, now, true).filter(function (r) { return inTrack[r.topic]; }).length;
+    var weak = E.weakest(state, bank, 3, track);
     var focusNames = weak.slice(0, 2).map(function (w) { return esc(topic(w.id).title); });
     var started = state.answered > 0;
 
     var html = masthead();
+    html += '<nav class="tracks" aria-label="Choose what to study">' + Object.keys(TRACKS).map(function (k) {
+      var n = E.trackTopics(bank, k).length;
+      return '<button class="track-btn" data-act="track" data-track="' + k + '" aria-pressed="' + (k === track) + '">' +
+        '<b>' + TRACKS[k].name + '</b><span>' + (k === 'course' ? 'Intermediate 2–3 · ' : 'Band 5–9 · ') + n + ' ' + TRACKS[k].unit + '</span></button>';
+    }).join('') + '</nav>';
     html += '<section class="slab today" aria-labelledby="today-h"><div class="today-top">' +
       '<div class="hello"><h1 id="today-h">' + (started ? 'Welcome back, Hiếu.' : 'Hi Hiếu. Let’s start.') + '</h1>' +
-      '<p>One session is about 30 minutes. It mixes old mistakes, your weakest topics and a short boss round.</p></div>' +
+      '<p>' + (track === 'course'
+        ? 'Coursebook session: about 30 minutes of grammar and vocabulary from your Intermediate 2–3 units, with old mistakes first and a short boss round.'
+        : 'One session is about 30 minutes. It mixes old mistakes, your weakest topics and a short boss round.') + '</p></div>' +
       '<dl class="stats">' +
-      '<div class="stat"><dt>topics mastered</dt><dd>' + mastered + '<small>/44</small></dd></div>' +
+      '<div class="stat"><dt>' + tr.unit + ' mastered</dt><dd>' + mastered + '<small>/' + topics.length + '</small></dd></div>' +
       '<div class="stat"><dt>questions answered</dt><dd>' + state.answered.toLocaleString('en') + '</dd></div>' +
       '<div class="stat"><dt>day streak</dt><dd>' + E.streak(state, now) + '</dd></div>' +
       '</dl></div>' +
@@ -199,8 +216,8 @@
           '<span class="tile-vi" lang="vi">' + esc(t.vi) + '</span><span class="why">' + why + '</span></a>';
       }).join('') + '</div></section>';
 
-    [1, 2, 3, 4].forEach(function (b) {
-      var ts = bank.topics.filter(function (t) { return t.band === b; });
+    tr.bands.forEach(function (b) {
+      var ts = topics.filter(function (t) { return t.band === b; });
       if (!ts.length) return;
       var bp = bandParts(ts[0]);
       var m = ts.filter(function (t) { return E.levelOf(state, t.id) === 3; }).length;
@@ -210,7 +227,8 @@
         ts.map(tile).join('') + '</div></section>';
     });
 
-    html += '<footer class="foot"><span>' + bank.questions.length.toLocaleString('en') + ' questions · 44 topics</span>' +
+    var qCount = topics.reduce(function (n, t) { return n + (bank.byTopic[t.id] || []).length; }, 0);
+    html += '<footer class="foot"><span>' + qCount.toLocaleString('en') + ' questions · ' + topics.length + ' ' + tr.unit + '</span>' +
       '<span id="sync-status" data-state="' + Sync.status + '">' + syncText(Sync.status) + '</span>' +
       '<span class="confirm" id="reset-zone"><button data-act="reset-ask">Reset progress</button></span></footer>';
     app.innerHTML = html;
@@ -227,6 +245,7 @@
     return '<a class="tile lvl-' + l + '" href="#lesson-' + esc(t.id) + '" aria-label="' + esc(label) + '">' +
       (prio ? '<span class="prio" title="One of your common mistakes">Your mistake</span>' : '') +
       '<span class="tile-title">' + esc(t.title) + '</span>' +
+      (t.grammar ? '<span class="tile-gram">' + esc(t.grammar) + '</span>' : '') +
       '<span class="tile-vi" lang="vi">' + esc(t.vi) + '</span>' +
       '<span class="tile-foot">' + badge(l) + ring(E.masteryProgress(st, t.id)) + '</span>' +
       (st && st.refresh ? '<span class="refresh">needs a refresh</span>' : '') + '</a>';
@@ -240,6 +259,20 @@
     if (t.timeline && t.timeline.length) html += '<section class="slab timeline" aria-label="Timeline"><div class="tl-wrap">' + timelineSvg(t.timeline) + '</div></section>';
     html += '<div class="pair">' + example('wrong', t.wrong) + example('right', t.right) + '</div>';
     html += '<aside class="tip"><b>Tip</b>' + esc(t.tip) + '</aside>';
+    if (t.say && t.say.length) {
+      html += '<section class="slab say" aria-labelledby="say-' + esc(t.id) + '"><h2 class="box-title" id="say-' + esc(t.id) + '">Useful phrases</h2>' +
+        t.say.map(function (g) {
+          return '<div class="say-group"><b>' + esc(g.label) + '</b><ul>' +
+            g.phrases.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul></div>';
+        }).join('') + '</section>';
+    }
+    if (t.words && t.words.length) {
+      html += '<section class="slab vocab" aria-labelledby="voc-' + esc(t.id) + '"><h2 class="box-title" id="voc-' + esc(t.id) + '">Vocabulary · ' + t.words.length + ' words</h2>' +
+        '<dl class="words">' + t.words.map(function (w) {
+          return '<div class="word"><dt>' + esc(w.en) + (w.pos ? ' <small>' + esc(w.pos) + '</small>' : '') + '</dt>' +
+            '<dd lang="vi">' + esc(w.vi) + '</dd></div>';
+        }).join('') + '</dl></section>';
+    }
     return html;
   }
 
@@ -295,15 +328,17 @@
 
   function renderLesson(id) {
     var t = topic(id), st = state.topics[id], l = st ? st.level : 0, bp = bandParts(t);
+    setTrack(E.trackOf(t));
     var html = masthead() + '<a class="btn btn-ghost back" href="#map">← Topic map</a>';
     html += '<article class="lesson"><header class="lesson-head">' +
       '<div class="lesson-meta"><span class="band-num">' + esc(bp.band) + '</span>' + badge(l) +
       (st ? '<span>' + st.correct + ' right of ' + st.answered + ' answered</span>' : '<span>Not started</span>') +
       (st && st.refresh ? '<span class="refresh">needs a refresh</span>' : '') + '</div>' +
-      '<h1>' + esc(t.title) + '</h1><p class="lesson-vi" lang="vi">' + esc(t.vi) + '</p></header>' +
+      '<h1>' + esc(t.title) + '</h1>' + (t.grammar ? '<p class="lesson-gram">' + esc(t.grammar) + '</p>' : '') +
+      '<p class="lesson-vi" lang="vi">' + esc(t.vi) + '</p></header>' +
       lessonBody(t) +
       '<div class="lesson-actions"><button class="btn btn-mark btn-xl" data-act="start-topic" data-topic="' + esc(id) + '">Start practice</button>' +
-      '<p>20 questions, ' + kindCount(id) + ' question types, about 8 minutes.</p></div></article>';
+      '<p>20 questions, ' + kindCount(id) + ' question types' + (t.words ? ', grammar and vocabulary mixed' : '') + ', about 8 minutes.</p></div></article>';
     app.innerHTML = html;
     animateChips();
     window.scrollTo(0, 0);
@@ -424,11 +459,11 @@
   function questionCard(item) {
     var v = item.view, q = v.q, done = ui.answered, res = ui.result;
     var html = '<article class="slab qcard" aria-labelledby="q-prompt"><div class="qtop">' +
-      '<span class="qkind">' + KIND_LABEL[q.kind] + '</span>' +
+      '<span class="qkind">' + kindLabel(q) + '</span>' +
       (item.isReview ? '<span class="review-tag">Review of an old mistake</span>' : '') +
       '<span class="qtopic">' + esc(topic(q.topic).title) + '</span></div>';
 
-    var wholeSentence = q.kind === 'correct' || (q.kind === 'choose' && q.prompt.indexOf('___') < 0);
+    var wholeSentence = q.kind === 'correct' || (q.kind === 'choose' && q.prompt.indexOf('___') < 0 && !q.label);
     var correctAns = q.kind === 'type' ? v.answer : v.options[v.answer];
     html += '<p id="q-prompt" class="prompt' + (wholeSentence ? ' small' : '') + '">' +
       promptHtml(q, done && !wholeSentence && (q.kind === 'choose' || q.kind === 'type') ? correctAns : undefined) + '</p>';
@@ -478,7 +513,7 @@
         explain = explain.replace(/^Correct\.\s*/, 'This sentence is correct. ');
       }
     } else if (q.kind !== 'correct' && !(q.kind === 'choose' && q.prompt.indexOf('___') < 0)) {
-      if (!res.correct || q.kind === 'fix') html += '<p class="fixed"><small>Correct sentence</small>' + esc(E.correctSentence(q)) + '</p>';
+      if (!res.correct || q.kind === 'fix') html += '<p class="fixed"><small>' + (q.label ? 'Correct answer' : 'Correct sentence') + '</small>' + esc(E.correctSentence(q)) + '</p>';
     }
     if (explain) html += '<p class="explain">' + esc(explain) + '</p>';
     return html;
@@ -575,7 +610,8 @@
     var act = el.getAttribute('data-act');
     if (act === 'theme') toggleTheme();
     else if (act === 'retry') boot();
-    else if (act === 'start-main') startSession({ mode: 'main' });
+    else if (act === 'start-main') startSession({ mode: 'main', track: track });
+    else if (act === 'track') { setTrack(el.getAttribute('data-track')); renderMap(); }
     else if (act === 'review') startSession({ mode: 'review' });
     else if (act === 'start-topic') startSession({ mode: 'topic', topic: el.getAttribute('data-topic') });
     else if (act === 'lesson-done') { ui.item = session.continueAfterLesson(); ui.answered = false; renderSession(); window.scrollTo(0, 0); }

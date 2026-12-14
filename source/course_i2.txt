@@ -1,0 +1,590 @@
+@i2-01|5|Unit 1 · Buying a car|Mua ô tô · Câu điều kiện loại 1|Use If + present simple for a real possibility, then will / can / might / should + base verb for the result. Give advice with should, ought to or It's a good idea to + verb.|c:If|s:subject|v:present simple|x:,|s:subject|aux:will / can / might / should|v:base verb|If you [[will buy]] a used car, have a mechanic check it.|If you [[buy]] a used car, have a mechanic check it.|Never put will in the if-clause. If the if-clause comes first, add a comma.|
+? Real conditionals (type 1)
+! Giving advice: You should test-drive it first. ;; You ought to compare prices. ;; It's a good idea to check the tires.
+! Persuading: It's a great deal! ;; You won't find a better price. ;; Think of all the money you'll save.
+! Accepting: OK, I'll take it. ;; That sounds good to me. ;; You've convinced me.
+! Refusing: Sorry, it's too expensive for me. ;; I don't think so. ;; I need to think about it.
+% automatic gearshift | n. | hộp số tự động
+% break down | phr.v. | hỏng hóc, chết máy
+% dealer | n. | đại lý, người bán xe
+% economy-sized | adj. | cỡ nhỏ, tiết kiệm
+% extra features | exp. | các tính năng bổ sung
+% great deal | exp. | món hời, giá tốt
+% have work done | exp. | mang đi sửa chữa, bảo dưỡng
+% latest model | exp. | mẫu đời mới nhất
+% luxury | adj. | sang trọng, cao cấp
+% oil leak | n. | sự rò rỉ dầu
+% tires | n. | lốp xe
+% used car | exp. | xe đã qua sử dụng
+% brand-new | adj. | mới tinh
+% second-hand | adj. | đã qua sử dụng (đồ cũ)
+% down payment | n. | tiền trả trước, đặt cọc
+% monthly payments | n. | tiền trả góp hàng tháng
+% value for your money | exp. | đáng đồng tiền
+% end-of-year sale | n. | đợt giảm giá cuối năm
+% afford | v. | đủ khả năng chi trả
+% cash-only basis | exp. | chỉ thanh toán tiền mặt
+% bargain | n./v. | món hời; mặc cả
+% guarantee | v./n. | bảo đảm; bảo hành
+% satisfied | adj. | hài lòng
+% test-drive | v. | lái thử
+% make up your mind | exp. | quyết định
+% have in mind | exp. | dự định, nghĩ tới
+% mechanic | n. | thợ sửa xe
+If you buy the latest model, you ___ a lot of money. | will spend | spend ;; would spend ;; spent | A real future result → will + base verb. | spend
+If the car ___ down again, I will sell it. | breaks | will break ;; broke ;; break | The if-clause takes the present simple, never will. "The car" → breaks. | break
+If you ___ a used car, you should have a mechanic check it. | buy | will buy ;; would buy ;; buys | Present simple in the if-clause. You → buy. | buy
+You can get a great deal if you ___ until the end-of-year sale. | wait | will wait ;; waited ;; waits | The if-clause can come second (no comma). It still takes the present simple. | wait
+If the dealer doesn't lower the price, I ___ buy the car. | won't | don't ;; wouldn't ;; didn't | Result of a real condition → will not (won't) + base verb. | will / not
+If you are short of cash, you ___ ask about monthly payments. | should | should to ;; ought ;; must to | Advice: should + base verb, with no "to". "Ought" always needs "to". | advice: s…
+You ___ to test-drive the car before you decide. | ought | should ;; must ;; would | "Ought" is followed by "to"; should, must and would are not. | advice + to: o…
+It's a good idea ___ the tires before a long trip. | to check | check ;; checked ;; ~checking | It's a good idea + to + verb. | check
+If the engine has an oil leak, the car ___ break down on the highway. | might | might to ;; mights ;; is might | might + base verb = a possible result. No "to", no -s. | possible: m…
+{P} will lend you the down payment if you ___ nicely. | ask | will ask ;; asked ;; asks | Present simple in the if-clause. You → ask. | ask
+If you don't pay the deposit today, the dealer ___ the car to someone else. | will sell | sells to ;; would sell ;; will sold | will + base verb for the result. | sell
+___ | If I get a raise, I will buy a brand-new car. | If I will get a raise, I buy a brand-new car. ;; If I get a raise, I would bought a brand-new car. ;; If I got a raise, I will buy a brand-new car. | Present simple in the if-clause, will + base verb in the result.
+My old car ___ on the highway, so I called a mechanic. | broke down | broke up ;; broke out ;; broke in | "Break down" = stop working (a car or machine). | hỏng, chết máy
+The price is 30% lower than last month. It's a ___! | great deal | great dealer ;; great deals ;; greatly deal | "A great deal" = a very good price, a bargain. | món hời
+I don't want to change gears myself, so I need a car with an ___. | automatic gearshift | automatic gearshifts ;; automatically gearshift ;; automation gearshift | "An" + singular noun: an automatic gearshift. | hộp số tự động
+We can't ___ a luxury car on my salary. | afford | effort ;; afford to ;; affordable | afford + noun: afford a car. | đủ khả năng chi trả
+You should ___ the car before you buy it. | test-drive | test-driving ;; test-drove ;; tests-drive | should + base verb. | lái thử
+Take your time. You don't have to make ___ your mind today. | up | out ;; off ;; over | "Make up your mind" = decide. | quyết định
+What kind of car do you have in ___? | mind | head ;; thought ;; idea | "Have in mind" = be thinking of, plan. | dự định, nghĩ tới
+If you aren't ___ with the car, the dealer will give you your money back. | satisfied | satisfying ;; satisfy ;; satisfaction | An -ed adjective describes how a person feels. | hài lòng
+I paid a small down payment, and now I make ___ of $300. | monthly payments | month payments ;; monthly pays ;; monthly paying | "Monthly payments" = money you pay every month. | tiền trả góp hàng tháng
+This second-hand car is real value for your ___. | money | price ;; cost ;; pay | "Value for your money" = worth what you pay. | đáng đồng tiền
+The dealer only sells on a cash-only ___, so you can't use a credit card. | basis | base ;; basic ;; bases | "On a cash-only basis" = only cash is accepted. | cơ sở (chỉ tiền mặt)
+This little economy-sized car uses very little ___. | gas | gases ;; gassy ;; gasses | "Economy-sized" cars are small and save fuel (gas). | xăng
+
+@i2-02|5|Unit 2 · Accidents|Tai nạn · Quá khứ hoàn thành tiếp diễn|Use had been + verb-ing for a longer action that continued up to another moment in the past. It often explains a past result: she was tired because she had been walking for hours.|s:Subject|aux:had been|v:verb-ing|x:for / since||c:when / before|s:subject|v:past simple|They [[have been hiking]] for six hours when they took a wrong turn.|They [[had been hiking]] for six hours when they took a wrong turn.|The long, earlier action takes had been + -ing. The later, short event takes the past simple.|seg:-0.9:-0.4:had been hiking;pt:-0.4:took a wrong turn;pt:0:now
+? Past perfect progressive
+! Warning: Be careful! ;; Look out! ;; Watch out! ;; You could get hurt. ;; You might fall.
+! Rules: You aren't supposed to park here. ;; You aren't allowed to swim here. ;; You mustn't drive over the speed limit.
+! Ignoring a warning: Don't worry, I'll be fine. ;; I know what I'm doing. ;; It's OK, I've done this before.
+% afraid | adj. | sợ hãi
+% bleed | v. | chảy máu
+% cliff | n. | vách đá
+% get stuck | phr.v. | bị mắc kẹt
+% injury | n. | vết thương, chấn thương
+% left behind | exp. | bị bỏ lại phía sau
+% recover | v. | hồi phục
+% rescue | v. | giải cứu
+% rocky | adj. | nhiều đá, gập ghềnh
+% slippery | adj. | trơn trượt
+% take a wrong turn | exp. | rẽ nhầm đường
+% terror | n. | nỗi kinh hoàng
+% hurt one's back | exp. | làm đau lưng
+% back problems | n. | bệnh đau lưng
+% by oneself / on one's own | exp. | tự mình làm
+% sprain | v. | làm bong gân
+% bandage | n./v. | băng gạc; băng bó
+% helicopter | n. | trực thăng
+% sidewalk | n. | vỉa hè
+% speed limit | n. | giới hạn tốc độ
+% sore neck / sore eyes | n. | đau cổ / mỏi đau mắt
+% put the gears into reverse | exp. | cài số lùi
+% gas pedal | n. | bàn đạp ga
+% rearview mirror | n. | gương chiếu hậu
+% hesitate | v. | do dự
+We ___ for three hours when we realized we had taken a wrong turn. | had been driving | have been driving ;; had been drove ;; were been driving | had been + -ing: a long action before a past moment. | drive
+Her eyes were sore because she ___ at the computer all day. | had been staring | has been staring ;; had been stared ;; had staring | The long action explains the past result (sore eyes). | stare
+How long ___ before the helicopter rescued them? | had they been waiting | they had been waiting ;; had they been waited ;; have they been waiting | Question order: had + subject + been + -ing. | they / wait
+The road was slippery because it ___ all night. | had been raining | has been raining ;; had been rain ;; was been raining | had been + -ing explains why the road was slippery. | rain
+My mother hurt her back because she ___ heavy boxes by herself. | had been lifting | has been lifting ;; had been lifted ;; had lifting | A long earlier action that caused a past result. | lift
+They had been climbing for two hours when one of them ___ his ankle. | sprained | had been spraining ;; has sprained ;; sprains | The short, later event → past simple. | sprain
+I ___ for long when I pressed the gas pedal by mistake. | hadn't been driving | haven't been driving ;; hadn't been drove ;; didn't been driving | Negative: had not (hadn't) been + -ing. | not / drive
+You ___ ride your bike on the sidewalk. It's against the rules. | aren't supposed to | aren't suppose to ;; don't supposed to ;; aren't supposing to | "Be supposed to" = it's the rule. Keep the -d. | not / suppose
+Look ___! There's a car coming! | out | up ;; at ;; for | "Look out!" = be careful, there's danger. | warning: o…
+You ___ drive faster than the speed limit. | mustn't | don't have to ;; mustn't to ;; needn't | "Mustn't" = it is not allowed. "Don't have to" = it isn't necessary. | must / not
+You ___ swim here. It's too dangerous. | aren't allowed to | don't allowed to ;; aren't allow to ;; aren't allowing to | be allowed to + verb = have permission. | not / allow
+___ | He was exhausted because he had been walking all day. | He was exhausted because he has been walking all day. ;; He was exhausted because he had been walked all day. ;; He was exhausted because he been walking all day. | had been + -ing explains the past result.
+The path was ___ after the rain, so we walked slowly. | slippery | slipping ;; slipped ;; slip | An adjective after "was". | trơn trượt
+The hikers ___ on a narrow ledge and couldn't move. | got stuck | got stick ;; get stuck ;; got sticking | "Get stuck" = be unable to move. Past story → got stuck. | bị mắc kẹt
+A helicopter ___ the climbers from the cliff. | rescued | rescue ;; rescuing ;; was rescued | Past simple, active. | giải cứu
+It took her six months to ___ from her injury. | recover | recovery ;; recovered ;; recovering | to + base verb. | hồi phục
+His knee was ___ badly, so the nurse put a bandage on it. | bleeding | bled ;; blood ;; bleed | was + -ing = past continuous. | chảy máu
+We ___ a wrong turn and got lost in the mountains. | took | made ;; did ;; got | The phrase is "take a wrong turn". | rẽ (nhầm đường)
+Don't ___ to call for help if you are in danger. | hesitate | hesitating ;; hesitated ;; hesitation | Don't + base verb. | do dự
+Check your ___ mirror before you put the gears into reverse. | rearview | rearward ;; backview ;; rearviewed | A "rearview mirror" shows what is behind the car. | chiếu hậu
+The little boy was ___ behind when the group left the cliff. | left | leave ;; leaving ;; lefted | "Be left behind" = the others go without you. | bị bỏ lại
+She screamed in ___ when the car began to slide. | terror | terrible ;; terrify ;; terrific | After "in" we need a noun. | nỗi kinh hoàng
+Be careful on that ___ path. There are stones everywhere. | rocky | rock ;; rocks ;; rockily | An adjective before a noun. | nhiều đá
+
+@i2-03|5|Unit 3 · Problems|Các rắc rối thường ngày · Quá khứ hoàn thành đơn|Use had + past participle for an action that was already finished before another past action. It often gives the reason for a past problem.|s:Subject|aux:had|v:past participle||x:earlier action|c:before / when / because|x:later action (past simple)|When I got to the party, everyone [[left]].|When I got to the party, everyone [[had left]].|Order matters: had + participle is the earlier action; the past simple is the later one.|pt:-0.8:had left;pt:-0.4:got there;pt:0:now
+? Past perfect simple
+! Asking a favor: Would you do me a favor? ;; Could you pick up my suit from the dry cleaners?
+! Asking for an opinion: What do you think of the steak? ;; How was the party?
+! Satisfied / not satisfied: The steak is very tender. ;; This is awful. It's over-cooked.
+! Apologizing: I'm so sorry. I didn't mean to. ;; Accepting: That's all right. ;; Don't worry about it.
+% acquaintance | n. | người quen
+% attend a party | exp. | tham dự bữa tiệc
+% get dressed | v. | mặc quần áo, chưng diện
+% gossip | v. | buôn chuyện, nói xấu sau lưng
+% have your hair done | exp. | đi làm tóc
+% hold a conversation | exp. | trò chuyện, duy trì cuộc hội thoại
+% impress | v. | gây ấn tượng
+% in common | exp. | có điểm chung
+% insult | v. | xúc phạm
+% part of the game | exp. | một phần tất yếu của cuộc chơi
+% run into | phr.v. | tình cờ gặp
+% show up | phr.v. | xuất hiện, có mặt
+% pick up | phr.v. | lấy đồ; đón
+% dry cleaners | n. | tiệm giặt khô
+% canceled | adj. | bị hủy
+% foreign minister | n. | bộ trưởng ngoại giao
+% spill | v. | làm đổ, tràn
+% blush | v. | đỏ mặt
+% connection | n. | mối quan hệ
+% carry on a conversation | exp. | tiếp tục trò chuyện
+% get used to | exp. | quen với
+% steak | n. | bít tết
+% tender | adj. | mềm (thịt)
+% awful | adj. | tệ hại
+% over-cooked | adj. | nấu quá chín
+% specialty | n. | món đặc sản
+% reserve a table | exp. | đặt bàn trước
+When I arrived, the party ___. | had already ended | has already ended ;; had already end ;; already ends | The party ended first, then I arrived → had + participle. | already / end
+I couldn't wear my suit because I ___ to pick it up from the dry cleaners. | had forgotten | have forgotten ;; had forgot ;; was forgotten | The reason happened earlier → past perfect. | forget
+She blushed because she ___ wine on the foreign minister. | had spilled | has spilled ;; had spill ;; was spilled | First she spilled the wine, then she blushed. | spill
+We couldn't eat at the restaurant because we ___ a table. | hadn't reserved | haven't reserved ;; hadn't reserve ;; didn't reserved | Negative: had not (hadn't) + participle. | not / reserve
+Tom didn't recognize me because we ___ for ten years. | hadn't met | haven't met ;; weren't met ;; hadn't meet | The ten years without meeting came before that moment. | not / meet
+By the time the guests arrived, we ___ the whole dinner. | had cooked | have cooked ;; had cook ;; ~cooked | "By the time" + past → the earlier action takes had + participle. | cook
+I went to the meeting, but it ___ canceled. Nobody had told me. | had been | has been ;; had ;; have been | Passive past perfect: had been + participle. | be
+Would you do me a ___? | favor | favorite ;; help ;; favorable | "Do someone a favor" = help them. | giúp (một việc)
+I'm so sorry. I didn't ___ to insult you. | mean | meant ;; meaning ;; means | didn't + base verb. | mean
+The steak was awful because the cook ___ it for too long. | had cooked | has cooked ;; had cook ;; cooks | The cooking happened before we ate it. | cook
+Could you ___ up the kids from school today? | pick | take ;; bring ;; get | "Pick up" = collect someone or something. | đón
+___ | I was hungry because I hadn't eaten all day. | I was hungry because I haven't eaten all day. ;; I was hungry because I hadn't ate all day. ;; I was hungry because I didn't eaten all day. | had not + past participle (eaten).
+I ___ an old friend at the supermarket yesterday. | ran into | ran out ;; ran over ;; ran away | "Run into" = meet by chance. | tình cờ gặp
+He promised to come, but he never ___. | showed up | showed off ;; showed out ;; shows up | "Show up" = arrive, appear. | xuất hiện
+They have a lot in ___: they both love music and travel. | common | same ;; similar ;; together | "Have something in common" = share interests. | điểm chung
+It's hard to ___ a conversation with someone who never listens. | hold | make ;; do ;; take | The phrase is "hold a conversation". | duy trì (trò chuyện)
+She wore an elegant dress to ___ her boss. | impress | impressive ;; impression ;; impressed | to + base verb. | gây ấn tượng
+Don't ___ about your colleagues behind their backs. | gossip | gossiping ;; gossips ;; gossiped | Don't + base verb. | buôn chuyện
+This steak is so ___. It's easy to cut. | tender | tough ;; tenderly ;; tendered | "Tender" meat is soft and easy to cut. | mềm
+She went to the salon to ___ her hair done. | have | make ;; take ;; let | "Have your hair done" = a hairdresser does it for you. | đi làm (tóc)
+Meeting strangers at work parties is part of the ___. | game | play ;; match ;; party | "Part of the game" = a normal part of the job. | cuộc chơi
+He isn't a close friend; he's just an ___. | acquaintance | acquaint ;; acquainted ;; acquaintances | "An" + singular noun. | người quen
+It took me a month to get used to ___ up so early. | getting | get ;; got ;; gets | "Get used to" + -ing. | dậy (get)
+Grilled fish is the restaurant's ___. Everybody orders it. | specialty | special ;; specially ;; specialist | A noun: the dish a place is famous for. | món đặc sản
+
+@i2-04|5|Unit 4 · Helping out|Giúp đỡ lẫn nhau · Câu tường thuật: câu kể và câu hỏi|Report a statement with said / told + (that). Report a yes/no question with asked + if / whether. Report a wh-question with asked + wh-word, then normal order: subject before verb. Move the tense one step back.|s:He|v:said / told me|c:(that)|s:subject|v:verb (one tense back)||s:She|v:asked (me)|c:if / whether / where…|s:subject|v:verb|She asked me where [[was the furnace]].|She asked me where [[the furnace was]].|A reported question has no do / does / did and no question mark.|
+? Reported speech: statements and questions · Past perfect review
+! Asking for help: Could you give me a hand? ;; Would you mind helping me? ;; I need some advice.
+! Agreeing to help: Sure, no problem. ;; I'd be glad to help.
+! Suggestions: How about calling a handyman? ;; Why don't you borrow my ladder? ;; If I were you, I'd check the furnace.
+! Accepting a suggestion: That's a good idea. ;; Good thinking!
+% advice | n. | lời khuyên
+% borrow | v. | vay, mượn
+% check | v. | kiểm tra
+% damage | n./v. | sự hư hại; làm hư hại
+% furnace | n. | lò sưởi, hệ thống sưởi
+% handyman | n. | thợ sửa chữa vặt
+% hint | n. | gợi ý, mẹo nhỏ
+% home repairs | n. | việc sửa chữa nhà cửa
+% leak | n./v. | chỗ rò rỉ; rò rỉ
+% redecorate | v. | trang trí lại
+% repair | v. | sửa chữa
+% replacement part | n. | linh kiện, phụ tùng thay thế
+% next door neighbor | n. | hàng xóm sát vách
+% move in | phr.v. | chuyển đến ở
+% groceries | n. | đồ tạp hóa, thực phẩm
+% owe someone a favor | exp. | nợ ai một ân huệ
+% take it easy | exp. | thư giãn, bình tĩnh
+% assignment | n. | bài tập, tiểu luận
+% due tomorrow | exp. | hạn nộp ngày mai
+% be good at | exp. | giỏi về
+% be allergic to | exp. | dị ứng với
+% thrilled | adj. | rất vui mừng, phấn khích
+% babysit | v. | trông trẻ
+"I'm moving in next week." → She said that she ___ in the following week. | was moving | is moving ;; moves ;; has moving | Reported speech: present → past (am moving → was moving). | move
+"Do you need help with the groceries?" → He asked me ___ help with the groceries. | if I needed | did I need ;; if did I need ;; ~if I need | Yes/no question → if + subject + verb, tense one step back. | I / need
+"Where is the leak?" → The handyman asked where ___. | the leak was | was the leak ;; is the leak ;; ~the leak is | Wh-question → statement order: subject + verb. | the leak / be
+"How much does the replacement part cost?" → I asked how much the replacement part ___. | cost | did cost ;; does cost ;; ~costs | No do / does / did in a reported question. "Cost" is also the past form. | cost
+"I have repaired the roof." → He told me he ___ the roof. | had repaired | has repaired ;; have repaired ;; had repair | Present perfect → past perfect. | repair
+She ___ me that she was allergic to cats. | told | said ;; asked ;; spoke | "Tell" + person; "say" without a person. | tell
+He ___ that the assignment was due tomorrow. | said | told ;; talked ;; spoke | "Said" + (that); no person after it. | say
+___ calling a handyman? | How about | Why don't ;; What about to ;; How about to | "How about" + verb-ing. | suggestion: H… a…
+Why don't you ___ my ladder? | borrow | borrowing ;; to borrow ;; borrowed | "Why don't you" + base verb. | borrow
+If I ___ you, I'd redecorate the living room. | were | am ;; will be ;; been | "If I were you, I'd…" gives advice. | be
+When we got home, we saw that the pipe ___ for hours. | had been leaking | has been leaking ;; had been leak ;; was been leaking | Review: had been + -ing for a long earlier action. | leak
+___ | She asked me whether I could babysit on Friday. | She asked me whether could I babysit on Friday. ;; She asked me whether I could babysit on Friday? ;; She asked to me whether I could babysit on Friday. | Reported question: statement order, no question mark, "asked me" (no "to").
+The storm caused a lot of ___ to the roof. | damage | damages ;; damaged ;; damaging | "Damage" (harm) is uncountable. | sự hư hại
+Can I ___ your drill? I'll give it back tomorrow. | borrow | lend ;; borrowing ;; lent | Borrow = take for a short time. Lend = give for a short time. | mượn
+The ___ isn't working, so the house is freezing. | furnace | furniture ;; furnish ;; furnaces | The furnace heats the house. | lò sưởi
+We called a ___ to fix the door and the shelves. | handyman | handymen ;; handy ;; hand-man | "A" + singular: a handyman. | thợ sửa chữa vặt
+Here's a helpful ___: put a bucket under the leak. | hint | hints ;; hinting ;; hinted | "A" + singular noun. | mẹo
+Can you give me some ___ about home repairs? | advice | advices ;; advise ;; an advice | "Advice" is uncountable: some advice, a piece of advice. | lời khuyên
+Thanks for helping me move. I owe you a ___. | favor | favorite ;; favors ;; favorable | "Owe someone a favor" = you must help them later. | ân huệ
+I'm ___ that you can come to my party! | thrilled | thrilling ;; thrill ;; thrills | An -ed adjective for how a person feels. | rất vui mừng
+She's very good ___ fixing things. | at | in ;; on ;; for | "Good at" + noun / -ing. | giỏi về
+Take it ___. The work can wait until tomorrow. | easy | easily ;; ease ;; easier | "Take it easy" = relax. | thư giãn
+I can't come tonight. My assignment is ___ tomorrow. | due | dead ;; due to ;; owed | "Due" = must be handed in. | hạn nộp
+Our new next door ___ moved in last week. | neighbor | neighborhood ;; neighbors ;; neighboring | A singular noun after "Our new next door". | hàng xóm
+We want to ___ the bedroom with new paint and curtains. | redecorate | redecoration ;; redecorating ;; decorator | want to + base verb. | trang trí lại
+
+@i2-05|5|Unit 5 · Dreams and ambitions|Ước mơ và hoài bão · Câu điều kiện loại 2|Use If + past simple, would / could + base verb for an imagined or unreal situation now. Use were for every subject: If I were rich…|c:If|s:subject|v:past simple (were)|x:,|s:subject|aux:would / could|v:base verb|If I [[would have]] a great voice, I would enter the singing trials.|If I [[had]] a great voice, I would enter the singing trials.|No would in the if-clause. The past form here doesn't mean past time; it means "not real".|
+? Unreal conditionals (type 2)
+! Asking for something: Could I have an application form, please? ;; Do you have a pen I could borrow? ;; May I have a glass of water?
+! Giving something: Here you are. ;; Here it is. ;; Sure, help yourself.
+% bothersome | adj. | phiền phức, gây khó chịu
+% deep | adj. | trầm, sâu (giọng nói)
+% deserted | adj. | vắng vẻ, không bóng người
+% disappointed | adj. | thất vọng
+% elegant | adj. | thanh lịch, tao nhã
+% full | adj. | dày, vang, tròn đầy (giọng hát)
+% glamorous | adj. | hào nhoáng, quyến rũ
+% loud | adj. | to, ồn ào
+% polite | adj. | lịch sự
+% rude | adj. | thô lỗ
+% tiny | adj. | nhỏ bé, tí hon
+% tough | adj. | khó khăn, cam go
+% promotion | n. | sự thăng chức
+% make a toast | exp. | nâng ly chúc mừng
+% deadline | n. | hạn chót
+% tight | adj. | gấp gáp
+% opportunity | n. | cơ hội
+% encourage | v. | khuyến khích, động viên
+% auditorium | n. | khán phòng
+% trials | n. | vòng thử giọng, thi tuyển
+% jealous | adj. | ghen tị
+% under a spell | exp. | như bị mê hoặc
+% register | v. | đăng ký
+% application form | n. | đơn đăng ký
+% audition | n. | buổi thử vai, thử giọng
+% registration fee | n. | phí đăng ký
+If I ___ a promotion, I would buy a bigger apartment. | got | get ;; would get ;; will get | Unreal now → past simple in the if-clause. | get
+If she had more time, she ___ for the audition. | would register | will register ;; registers ;; would registered | Result → would + base verb. | register
+If I ___ you, I would apply for the job. | were | am ;; would be ;; be | "If I were you" gives advice. Use were for every subject. | be
+What ___ you do if you won a singing contest? | would | will ;; do ;; did | An imagined situation → would + base verb. | will → ?
+If he weren't so shy, he ___ sing in front of the whole auditorium. | could | can ;; will ;; could to | could + base verb = would be able to. | can
+My sister would travel the world if she ___ so much work. | didn't have | doesn't have ;; wouldn't have ;; hasn't | Past simple negative in the if-clause. | not / have
+If the deadline ___ so tight, we would go to the party. | weren't | aren't ;; wouldn't be ;; isn't | were / weren't in the if-clause. | not / be
+I would make a toast if I ___ how to speak in public. | knew | know ;; would know ;; known | Past simple in the if-clause. | know
+Could I ___ an application form, please? | have | having ;; to have ;; had | Could I + base verb? | have
+Here you ___. | are | is ;; be ;; were | "Here you are" = I'm giving it to you. | be
+If you practiced every day, your voice ___ fuller. | would become | will become ;; would became ;; becomes | would + base verb. | become
+___ | If I were a famous singer, I would live a glamorous life. | If I was a famous singer, I will live a glamorous life. ;; If I would be a famous singer, I would live a glamorous life. ;; If I were a famous singer, I lived a glamorous life. | Were in the if-clause, would + base verb in the result.
+The streets were ___. There was nobody around. | deserted | deserting ;; desert ;; deserts | An adjective: "deserted" = empty of people. | vắng vẻ
+She was ___ when she didn't pass the trials. | disappointed | disappointing ;; disappoint ;; disappointment | -ed adjective = how a person feels. | thất vọng
+He has a ___ voice, perfect for the role of the king. | deep | depth ;; deeply ;; deepen | An adjective before "voice". | trầm
+The music is too ___. Please turn it down. | loud | loudly ;; aloud ;; loudness | An adjective after "too". | to, ồn ào
+It's ___ to interrupt people when they are talking. | rude | polite ;; rudely ;; rudeness | It's + adjective + to-verb. | thô lỗ
+She looked ___ in her long black dress. | elegant | elegance ;; elegantly ;; elegants | "Look" + adjective. | thanh lịch
+Her friends were ___ of her success. | jealous | jealousy ;; jealously ;; jealousness | "Be jealous of" + noun. | ghen tị
+My parents always ___ me to follow my dreams. | encourage | encouragement ;; encouraging ;; courage | encourage + person + to-verb. | khuyến khích
+The ___ fee is $20. You pay it when you sign up. | registration | register ;; registered ;; registering | "Registration fee" = the money to sign up. | đăng ký
+This is a great ___ to show your talent. | opportunity | opportunities ;; opportune ;; opportunist | "A" + singular noun. | cơ hội
+The audience sat as if they were under a ___. | spell | spill ;; spelling ;; spells | "Under a spell" = completely charmed. | phép thuật (mê hoặc)
+Our kitten is so ___. It fits in my hand. | tiny | tidy ;; tinny ;; tinier | "Tiny" = very small. | nhỏ xíu
+The noise from the street is really ___. I can't sleep. | bothersome | bother ;; bothered ;; bothering | An adjective: "bothersome" = annoying. | phiền phức
+
+@i2-06|5|Unit 6 · Money matters|Vấn đề tiền bạc · Câu tường thuật: lùi thì và đổi trạng từ|When you report later, move the tense one step back and change time words: today → that day, yesterday → the day before, tomorrow → the next day, last night → the night before, this → that, here → there.|x:am / is / do|v:→ was / did||x:did / have done|v:→ had done||x:will / can / must|v:→ would / could / had to||x:today / yesterday / tomorrow|v:→ that day / the day before / the next day|He said he would deliver it [[tomorrow]].|He said he would deliver it [[the next day]].|If you report on the same day and it is still true, you can keep the tense and the time words.|
+? Reported speech: tense and time changes
+! Reporting: She said (that)… ;; He told me (that)… ;; They claimed (that)… ;; The salesman recommended buying…
+% get your money's worth | exp. | mua đáng đồng tiền
+% furniture | n. | đồ nội thất
+% purchase | n./v. | món đồ mua; mua sắm
+% delivery | n. | sự giao hàng
+% free of charge | exp. | miễn phí
+% budget | n. | ngân sách
+% limited budget | n. | ngân sách hạn hẹp
+% short of cash | exp. | thiếu tiền mặt
+% consumers / buyers / customers | n. | người tiêu dùng / người mua / khách hàng
+% products / items | n. | sản phẩm / món hàng
+% reasonable | adj. | hợp lý (giá cả)
+% recommend | v. | giới thiệu, khuyên dùng
+% consider | v. | cân nhắc
+% claim | v. | tuyên bố, khẳng định
+% quiz show | n. | chương trình đố vui
+% soap opera | n. | phim truyền hình dài tập
+% broadcast | n. | chương trình phát sóng
+% composer | n. | nhà soạn nhạc
+% participant | n. | người tham gia
+% announcer | n. | phát thanh viên
+% symphony | n. | nhạc giao hưởng
+% deaf | adj. | điếc
+% quote | n. | câu trích dẫn
+% raise | n. | sự tăng lương
+% offer a raise | exp. | đề nghị tăng lương
+% accept an offer | exp. | chấp nhận lời đề nghị
+% intend to | v. | có ý định
+"I can't afford it." → She said she ___ afford it. | couldn't | ~can't ;; wouldn't ;; mustn't | can → could. | can / not
+"We will deliver the furniture free of charge." → They said they ___ deliver the furniture free of charge. | would | ~will ;; shall ;; were | will → would. | will
+"I bought a sofa yesterday." → He said he had bought a sofa ___. | the day before | ~yesterday ;; the next day ;; tomorrow | yesterday → the day before (or the previous day). | yesterday
+"The sale ends today." → She said the sale ended ___. | that day | ~today ;; this day ;; the day | today → that day. | today
+"I must stay within my budget." → He said he ___ stay within his budget. | had to | must to ;; ~has to ;; musted | must → had to. | must
+"I'll call you tomorrow." → She said she would call me ___. | the next day | ~tomorrow ;; the day before ;; yesterday | tomorrow → the next day (or the following day). | tomorrow
+"We watched a quiz show last night." → They said they ___ a quiz show the night before. | had watched | have watched ;; watch ;; had watch | Past simple → past perfect. | watch
+"I am short of cash." → Tom said he ___ short of cash. | was | ~is ;; were ;; has been | am → was. | be
+"This product is reasonable." → The salesman claimed that ___ product was reasonable. | that | ~this ;; these ;; those | this → that. | this
+"The boss has offered me a raise." → She told me the boss ___ her a raise. | had offered | ~has offered ;; had offer ;; have offered | Present perfect → past perfect. | offer
+"Are you considering a new car?" → He asked me if I ___ a new car. | was considering | ~am considering ;; were considering ;; was consider | Present continuous → past continuous. | consider
+___ | He said that he had seen the broadcast the night before. | He said that he has seen the broadcast last night. ;; He said me that he had seen the broadcast the night before. ;; He told that he had seen the broadcast the night before. | said (that) / told + person, past perfect, the night before.
+The delivery is free of ___. | charge | charges ;; price ;; pay | "Free of charge" = you don't pay. | phí (miễn phí)
+We're on a ___ budget, so we can't buy new furniture. | limited | limit ;; limiting ;; limitless | "A limited budget" = not much money. | hạn hẹp
+I'm short ___ cash this week. | of | in ;; on ;; with | "Short of cash" = not enough money. | thiếu
+Compare prices first, so you get your money's ___. | worth | value ;; worthy ;; cost | "Get your money's worth" = get good value. | đáng giá
+Beethoven was a famous ___ who wrote music even after he became deaf. | composer | composition ;; compose ;; composing | A person who writes music. | nhà soạn nhạc
+My mother never misses her favorite soap ___. | opera | show ;; drama ;; series | "Soap opera" = a TV drama with many episodes. | phim dài tập
+The boss offered me a ___, but I asked for more. | raise | ~rise ;; raising ;; raised | In American English, "a raise" = more pay. | tăng lương
+I ___ to accept the offer. | intend | intention ;; intending ;; intent | "Intend to" + verb = plan to. | có ý định
+The store manager ___ this sofa because it's very comfortable. | recommended | recommendation ;; recommend to ;; recommending | Past simple verb. | khuyên dùng
+Before making a big ___, compare prices in three stores. | purchase | purchased ;; purchasing ;; purchaser | "A big purchase" = something expensive you buy. | món đồ mua
+Every ___ on the quiz show won a small prize. | participant | participate ;; participation ;; participating | "Every" + singular noun (a person). | người tham gia
+The ___ read the news on the radio. | announcer | announcement ;; announce ;; announced | A person who reads news on radio or TV. | phát thanh viên
+The orchestra played Beethoven's Ninth ___. | Symphony | Sympathy ;; Symphonic ;; Symphonies | A long piece of music for an orchestra. | nhạc giao hưởng
+These prices are very ___. I can buy everything I need. | reasonable | reason ;; reasonably ;; reasoning | An adjective: fair, not too expensive. | hợp lý
+
+@i2-07|5|Unit 7 · Politics|Chính trị · Động từ tường thuật và từ nối|Report with verbs that show meaning: admitted (that), claimed (that / to be), promised to + verb, warned someone not to + verb, wanted to know if / wh-. Join ideas: because + clause; despite / in spite of + noun or -ing; However, + new sentence; fortunately; in my opinion.|s:He|v:promised|x:to + verb||s:She|v:warned them|x:not to + verb||c:Despite / In spite of|o:noun / verb-ing||c:However,|o:new sentence|[[Despite]] he lost the election, he stayed positive.|[[Although]] he lost the election, he stayed positive.|Despite + noun or -ing. Although + subject + verb.|
+? Reported speech review · Connectors
+! Showing you are unhappy: I can't believe they raised taxes! ;; I'm really unhappy about the results. ;; I'm not pleased with the campaign. ;; I don't like the idea of a new tax.
+% vote | v./n. | bỏ phiếu; lá phiếu
+% election | n. | cuộc bầu cử
+% election results | n. | kết quả bầu cử
+% political candidate | n. | ứng cử viên chính trị
+% Liberal Party | n. | Đảng Tự do
+% Conservative Party | n. | Đảng Bảo thủ
+% New Reform Party | n. | Đảng Cải cách Mới
+% press conference | n. | cuộc họp báo
+% headquarters | n. | trụ sở chính
+% defeat | v./n. | đánh bại; thất bại
+% in favor of | exp. | ủng hộ
+% against | prep. | phản đối
+% propose | v. | đề xuất
+% key issue | n. | vấn đề then chốt
+% campaign | n. | chiến dịch tranh cử
+% elect | v. | bầu chọn
+% voters | n. | cử tri
+% resign | v. | từ chức
+% campaign funds | n. | quỹ tranh cử
+% flyers | n. | tờ rơi
+% crime law | n. | luật tội phạm, hình sự
+% investigate | v. | điều tra
+% suspected of | exp. | bị nghi ngờ
+% arson | n. | tội phóng hỏa
+% threats | n. | lời đe dọa
+% murder | v./n. | ám sát, giết người
+% suspicious | adj. | khả nghi
+% conceal | v. | che giấu
+% bomb squad | n. | đội rà phá bom mìn
+% take in for questioning | exp. | đưa về thẩm vấn
+% admit | v. | thừa nhận
+% guilty | adj. | có tội
+% evidence | n. | bằng chứng
+% office politics | n. | chính trị công sở
+% fire | v. | sa thải
+% hire | v. | tuyển dụng
+% promote | v. | thăng chức
+The candidate ___ to lower taxes if he was elected. | promised | admitted ;; denied ;; warned | promise + to + verb. | promise
+The police warned us ___ near the building. | not to go | to not going ;; don't go ;; not go | warn + person + not to + verb. | not / go
+The minister ___ that he had made a mistake. | admitted | promised ;; warned ;; wanted | admit (that) = say that something bad is true. | admit
+The reporters wanted to know ___ the president would resign. | whether | that ;; what ;; does | A yes/no question → if / whether. | w…
+___ the bad weather, many voters went to the polls. | Despite | Although ;; Because ;; However | Despite + noun. | concession: D…
+In spite ___ the evidence, the jury did not find him guilty. | of | to ;; from ;; for | "In spite of" + noun. | preposition
+The party lost the election ___ it had no money for its campaign. | because | despite ;; however ;; in spite of | because + subject + verb (a reason). | reason
+The campaign was expensive. ___, it was very successful. | However | Despite ;; Because ;; Although | "However," starts a new sentence and shows contrast. | contrast
+___, nobody was hurt in the fire. | Fortunately | Fortune ;; Fortunate ;; Unfortunately | An adverb at the start of the sentence: luckily. | fortune
+She claimed ___ innocent. | to be | being ;; be ;; that be | claim + to + verb. | be
+I'm really unhappy ___ the election results. | about | for ;; on ;; at | "Unhappy about" + noun. | preposition
+___, the government should spend more on schools. | In my opinion | In my opinions ;; On my opinion ;; For my opinion | "In my opinion" introduces your view. | opinion
+___ | The suspect admitted that he had concealed the evidence. | The suspect admitted that he has concealed the evidence yesterday. ;; The suspect admitted to conceal the evidence. ;; The suspect admitted me that he had concealed the evidence. | admit (that) + past perfect. No person after "admit".
+The police are ___ the fire at the party headquarters. | investigating | investigation ;; investigate ;; investigator | are + -ing. | điều tra
+He was suspected ___ arson. | of | for ;; with ;; about | "Suspected of" + crime. | bị nghi ngờ
+The jury decided he was ___ of murder. | guilty | guilt ;; guiltily ;; guiltiness | An adjective: "guilty of" a crime. | có tội
+Are you in ___ of the new crime law? | favor | favorite ;; favorable ;; favorably | "In favor of" = support. | ủng hộ
+Who will you ___ for in the election? | vote | voter ;; voting ;; votes | will + base verb. | bỏ phiếu
+The minister was forced to ___ after the scandal. | resign | resignation ;; resigned ;; resigning | to + base verb. | từ chức
+The Liberal Party ___ the Conservatives by 2,000 votes. | defeated | defeat ;; won ;; failed | "Defeat" + the other side; "win" + the election. | đánh bại
+The bomb squad found a ___ package near the door. | suspicious | suspicion ;; ~suspect ;; suspiciously | An adjective before a noun. | khả nghi
+The police took him in for ___. | questioning | questions ;; question ;; questioned | "Take in for questioning". | thẩm vấn
+The boss decided to ___ him because he was always late. | fire | hire ;; promote ;; elect | "Fire" = make someone leave their job. | sa thải
+Volunteers handed out ___ for the campaign. | flyers | flyer ;; flies ;; fly | Plural: many pieces of paper. | tờ rơi
+The citizens will ___ a new mayor next month. | elect | election ;; elective ;; elected | will + base verb. | bầu chọn
+Education was the key ___ of the campaign. | issue | tissue ;; issues ;; issued | "Key issue" = the most important topic. | vấn đề
+The president will answer questions at a press ___. | conference | conferences ;; confidence ;; conferring | "Press conference" = a meeting with reporters. | họp báo
+
+@i2-08|5|Unit 8 · Instructions|Chỉ dẫn · Thể sai khiến và cho phép|have / get + thing + past participle = someone does it for you. get + person + to + verb = persuade. make + person + base verb = force. let + person + base verb = allow. want / would like + thing + past participle.|v:have / get|o:the furnace|v:inspected (V3)||v:get|o:someone|x:to + verb||v:make / let|o:someone|v:base verb|We had the roof [[repair]] before winter.|We had the roof [[repaired]] before winter.|"Have something done": the thing first, then the past participle.|
+? Causatives / permissives · Polite instructions
+! Polite instructions: Would you mind checking the furnace? ;; Could you change the light bulb? ;; Would you please double-check the tickets?
+! Replying: Not at all. ;; Sure, no problem. ;; Of course.
+% forecast | n. | dự báo
+% furnace | n. | lò sưởi
+% inspect | v. | kiểm tra, thanh tra
+% freeze | v. | đóng băng, chết cóng
+% roof | n. | mái nhà
+% leak | n. | chỗ dột
+% ceiling | n. | trần nhà
+% helpful hints | n. | mẹo hữu ích
+% handyman | n. | thợ sửa chữa
+% light bulb | n. | bóng đèn
+% flight information card | n. | thẻ thông tin chuyến bay
+% duty-free items | n. | hàng miễn thuế
+% baggage claim | n. | khu vực nhận hành lý
+% customs inspection | n. | kiểm tra hải quan
+% declare | v. | khai báo hải quan
+% travel documents | n. | giấy tờ du lịch
+% patiently | adv. | kiên nhẫn
+% visa | n. | thị thực
+% foreign currency | n. | ngoại tệ
+% withdraw cash | exp. | rút tiền mặt
+% double-check | v. | kiểm tra lại
+% hand luggage | n. | hành lý xách tay
+% foreign embassy | n. | đại sứ quán nước ngoài
+% emergency numbers | n. | số điện thoại khẩn cấp
+We should have the furnace ___ before it gets cold. | inspected | inspect ;; to inspect ;; inspecting | have + thing + past participle. | inspect
+I got the handyman ___ the leak in the ceiling. | to fix | fix ;; fixed ;; ~fixing | get + person + to + verb. | fix
+My parents made me ___ my room every Saturday. | clean | to clean ;; cleaned ;; cleaning | make + person + base verb (no "to"). | clean
+The customs officer didn't let us ___ the duty-free items. | keep | to keep ;; kept ;; keeping | let + person + base verb. | keep
+Where did you get your visa ___? | done | do ;; to do ;; doing | get + thing + past participle. | do
+Would you mind ___ the window? | closing | to close ;; close ;; closed | "Would you mind" + verb-ing. | close
+Could you ___ the light bulb, please? | change | changing ;; to change ;; changed | Could you + base verb. | change
+I'd like the roof ___ before the rain comes. | repaired | repair ;; repairing ;; to repair | would like + thing + past participle. | repair
+She had her hand luggage ___ at security. | checked | check ;; checking ;; to check | have + thing + past participle. | check
+Would you please ___ the tickets? | double-check | double-checking ;; to double-check ;; double-checked | "Would you please" + base verb. | double-check
+They let the children ___ up late on holiday. | stay | to stay ;; stayed ;; staying | let + person + base verb. | stay
+___ | They made us wait patiently at customs inspection. | They made us to wait patiently at customs inspection. ;; They made us waited patiently at customs inspection. ;; They made us waiting patiently at customs inspection. | make + person + base verb.
+You must ___ any items over $800 at customs. | declare | declaration ;; declared ;; declaring | must + base verb. | khai báo
+After the flight, collect your bags at the baggage ___. | claim | claims ;; claimed ;; clam | "Baggage claim" = where you collect bags. | nhận hành lý
+The weather ___ says it will freeze tonight. | forecast | forecasts ;; forecasting ;; foresee | "The weather forecast" = what the weather will be. | dự báo
+I'll ___ cash from an ATM at the airport. | withdraw | withdrawal ;; withdrew ;; withdrawn | will + base verb. | rút (tiền)
+Always ___ your travel documents before you leave home. | double-check | double-checking ;; double-checked ;; double-checks | An instruction: base verb. | kiểm tra lại
+If you lose your passport, contact the foreign ___. | embassy | embassies ;; embassador ;; embossy | "Embassy" = a country's office in another country. | đại sứ quán
+Pipes can ___ if the house gets too cold. | freeze | froze ;; frozen ;; freezing | can + base verb. | đóng băng
+Water was dripping from the ___ because the roof had a leak. | ceiling | sealing ;; ceilings ;; seiling | The ceiling is the top of a room. | trần nhà
+Write down the ___ numbers before you travel. | emergency | emergence ;; emergent ;; urgency | "Emergency numbers" = numbers to call for help. | khẩn cấp
+Change some money into foreign ___ before you go. | currency | current ;; currents ;; currencies | "Foreign currency" = another country's money. | ngoại tệ
+Please wait ___ until your name is called. | patiently | patient ;; patience ;; patients | An adverb describes how you wait. | kiên nhẫn
+Fill out the flight information ___ before you land. | card | cart ;; cards ;; car | "Flight information card" = a form on the plane. | thẻ
+
+@i2-09|5|Unit 9 · Recycling|Tái chế · Tiền tố|A prefix changes the meaning of a word: re- = again, co- = together, pre- = before, auto- = self, bi- = two, mono- = one, multi- = many, up- = improve, down- = lower in value, under- = below.|o:prefix|x:+|v:root word|x:=|o:new meaning||o:re-|x:+|v:use|x:=|o:use again|We should [[use again]] glass jars and plastic bottles.|We should [[reuse]] glass jars and plastic bottles.|Upcycling makes something worth more. Downcycling makes something worth less.|
+? Word formation: prefixes
+% auto- | prefix | tự thân (self): autobiography
+% bi- | prefix | hai (two): bi-weekly
+% co- | prefix | cùng nhau (together): cooperate
+% down- | prefix | giảm giá trị: downcycle
+% mono- | prefix | một (one): monolingual
+% multi- | prefix | nhiều (many): multipurpose
+% pre- | prefix | trước (before): precaution
+% re- | prefix | lại (again): reuse
+% under- | prefix | dưới (below): underpaid
+% up- | prefix | nâng cấp, cải thiện: upcycle
+% recycle | v. | tái chế
+% recyclables | n. | vật liệu có thể tái chế
+% upcycle | v. | tái chế thành sản phẩm giá trị cao hơn
+% downcycle | v. | tái chế thành sản phẩm giá trị thấp hơn
+% reuse | v. | tái sử dụng
+% donate | v. | quyên góp
+% containers | n. | thùng chứa
+% recycling bins | n. | thùng rác tái chế
+% label | n. | nhãn dán
+% plastic bottles | n. | chai nhựa
+% cans | n. | lon
+% glass jars | n. | lọ thủy tinh
+% paper towels | n. | khăn giấy
+% fruit and vegetable peels | n. | vỏ rau củ quả
+% egg shells | n. | vỏ trứng
+% compost heap | n. | đống phân ủ hữu cơ
+% fertilizer | n. | phân bón
+% landfill | n. | bãi chôn lấp rác
+% garbage heap | n. | đống rác
+% rags | n. | giẻ lau
+% wrappers | n. | vỏ bọc bánh kẹo
+% bottle caps | n. | nắp chai
+% quilted blanket | n. | chăn chần bông
+% wall hooks | n. | móc treo tường
+% packing material | n. | vật liệu đóng gói
+% workshop | n. | xưởng thực hành, hội thảo
+% mosaic | n. | tranh ghép mảnh
+% safety glasses | n. | kính bảo hộ
+% natural resource | n. | tài nguyên thiên nhiên
+% senior citizens | n. | người cao tuổi
+% swap | n. | buổi trao đổi đồ
+% homemade | adj. | tự làm tại nhà
+% survey | n. | cuộc khảo sát
+Don't throw away glass jars. You can ___ them. | reuse | preuse ;; couse ;; monouse | re- = again: reuse = use again. | use
+If we all ___, we can protect our natural resources. | cooperate | reoperate ;; preoperate ;; underoperate | co- = together: cooperate = work together. | operate
+She turned old jeans into a stylish bag. She ___ them. | upcycled | downcycled ;; ~recycled ;; precycled | up- = improve: the new thing is worth more. | cycle
+Office paper is often ___ into lower-quality products like paper towels. | downcycled | upcycled ;; autocycled ;; bicycled | down- = lower in value. | cycle
+A book that someone writes about their own life is an ___. | autobiography | biography ;; cobiography ;; monobiography | auto- = self. "An" before a vowel sound. | biography
+Take every ___ and wear safety glasses in the workshop. | precaution | recaution ;; autocaution ;; undercaution | pre- = before: something you do before danger. | caution
+Our recycling bins are collected ___, every two weeks. | bi-weekly | multi-weekly ;; mono-weekly ;; co-weekly | bi- = two. | weekly
+This tool is ___: you can cut, open bottles and fix things with it. | multipurpose | monopurpose ;; bipurpose ;; prepurpose | multi- = many. | purpose
+He only speaks one language. He is ___. | monolingual | bilingual ;; multilingual ;; colingual | mono- = one. | lingual
+Many recycling workers are ___, so they earn very little. | underpaid | uppaid ;; prepaid ;; copaid | under- = below (too little). | paid
+Before the swap, the volunteers ___ all the clothes into sizes. | presorted | resorted ;; cosorted ;; downsorted | pre- = before: sorted in advance. | sort
+Put plastic bottles and cans in the ___ bins. | recycling | recycle ;; recycled ;; recyclable | "Recycling bins" = bins for things to recycle. | tái chế
+Fruit and vegetable peels can go on the ___ heap. | compost | composed ;; composition ;; compose | A compost heap turns food waste into soil. | phân ủ
+Compost makes a great natural ___ for the garden. | fertilizer | fertile ;; fertilize ;; fertility | A noun: something that helps plants grow. | phân bón
+Most of our trash ends up in a ___. | landfill | landland ;; landfilling ;; fill-land | A landfill = a place where trash is buried. | bãi chôn lấp rác
+Instead of throwing old clothes away, ___ them to charity. | donate | donation ;; donating ;; donor | An instruction: base verb. | quyên góp
+Read the ___ to see if the container can be recycled. | label | labeled ;; labeling ;; lable | "The label" = the sticker with information. | nhãn
+Grandma made a ___ blanket from old pieces of fabric. | quilted | quilts ;; quilter ;; quilten | "A quilted blanket" is made of sewn layers. | chần bông
+We use old T-shirts as ___ for cleaning. | rags | rugs ;; rag ;; wraps | "Rags" = old cloth for cleaning. | giẻ lau
+The children made a colorful ___ from broken tiles. | mosaic | mosaics ;; museum ;; mosquito | A picture made of small pieces. | tranh ghép mảnh
+Let's organize a clothes ___ so people can exchange things they don't need. | swap | swamp ;; swaps ;; swapping | "A swap" = an event to exchange things. | trao đổi đồ
+We did a ___ to find out how many families recycle. | survey | surveys ;; surveyor ;; serve | "Do a survey" = ask many people questions. | khảo sát
+Keep the bubble wrap. You can reuse it as packing ___. | material | materials ;; maternal ;; matter | "Packing material" protects things in a box. | vật liệu
+These cookies are ___. My mom baked them this morning. | homemade | home-making ;; homemaker ;; housemade | "Homemade" = made at home, not in a factory. | tự làm tại nhà
+Candy ___ can't go in the paper bin. | wrappers | wrapping up ;; rappers ;; wraps up | "Wrappers" = the paper or plastic around candy. | vỏ bọc
+
+@i2-10|5|Unit 10 · Movie making|Làm phim · Quá khứ đơn và quá khứ tiếp diễn|Past simple (V2 / -ed) = a finished action. Past continuous (was / were + verb-ing) = an action in progress at a past moment. When a short action interrupts a long one: while + long action (-ing), when + short action (past simple).|s:Subject|v:V2 / -ed|x:(finished)||s:Subject|aux:was / were|v:verb-ing|c:when|v:short action (V2)|The actors [[learned]] their lines when the director called them.|The actors [[were learning]] their lines when the director called them.|While + past continuous. When + past simple (usually).|seg:-0.8:-0.3:were learning;pt:-0.5:called;pt:0:now
+? Past simple vs past progressive
+% costume designer | n. | nhà thiết kế phục trang
+% makeup artist | n. | chuyên viên trang điểm
+% director | n. | đạo diễn
+% producer | n. | nhà sản xuất
+% camera operator | n. | người quay phim
+% sound mixer | n. | kỹ thuật viên hòa âm
+% script writer | n. | người viết kịch bản
+% cinematographer | n. | đạo diễn hình ảnh
+% filmmaker / moviemaker | n. | nhà làm phim
+% film set | n. | phim trường
+% shoot a movie | exp. | quay phim
+% special effects | n. | kỹ xảo đặc biệt
+% documentary | n. | phim tài liệu
+% feature film | n. | phim truyện điện ảnh
+% drama | n. | phim chính kịch
+% comedy | n. | phim hài
+% film crew | n. | đoàn làm phim
+% learn one's lines | exp. | học thuộc lời thoại
+% script / screenplay | n. | kịch bản
+% audition | n. | buổi thử vai
+% film festival | n. | liên hoan phim
+% finalists | n. | những người vào chung kết
+% scene | n. | cảnh quay
+% take | n. | lần quay
+% stage acting | n. | diễn xuất sân khấu
+% behind the scenes | exp. | hậu trường
+% film reels | n. | cuộn phim nhựa
+% light-sensitive celluloid material | n. | chất liệu phim xenlulô nhạy sáng
+% editing process | n. | quá trình dựng phim
+% tough question | n. | câu hỏi hóc búa
+% Bachelor of Fine Arts | n. | Cử nhân Mỹ thuật
+% One Year Certificate | n. | Chứng chỉ 1 năm
+% campus | n. | khuôn viên trường
+The camera operator ___ a scene when the lights went out. | was filming | filmed ;; is filming ;; were filming | An action in progress, interrupted → was + -ing. | film
+While the actors ___ lunch, the director rewrote the script. | were having | ~had ;; was having ;; are having | "While" + the background action → past continuous. Actors → were. | have
+The film crew ___ the movie in Vietnam in 2019. | shot | ~was shooting ;; shoots ;; has shot | A finished action at a finished time → past simple. | shoot
+She ___ her lines when the makeup artist came in. | was learning | ~learned ;; is learning ;; were learning | The long action was in progress when someone came in. | learn
+What ___ when the fire alarm rang? | were you doing | ~did you do ;; you were doing ;; was you doing | In progress at that moment → were + you + -ing. | you / do
+The director ___ the actors, gave instructions and started the take. | called | was calling ;; calls ;; has called | A list of finished actions → past simple. | call
+I ___ the documentary when my phone rang, so I missed the ending. | was watching | ~watched ;; am watching ;; were watching | The long action was interrupted by the phone. | watch
+The special effects ___ a lot of money last year. | cost | were costing ;; costed ;; costs | "Cost" is irregular: cost – cost – cost. | cost
+___ you see the film festival last weekend? | Did | Were ;; Was ;; Do | Past simple question: Did + subject + base verb. | do
+It ___ when we arrived at the film set, so the crew stopped shooting. | was raining | rained ;; is raining ;; were raining | The weather was in progress when we arrived. | rain
+Nobody ___ while the director was speaking. | was talking | were talking ;; is talking ;; talks | Two actions in progress at the same time → both continuous. "Nobody" → was. | talk
+___ | While we were waiting for the audition, we practiced our lines. | While we waited for the audition, we were practice our lines. ;; While we were wait for the audition, we practiced our lines. ;; While we was waiting for the audition, we practiced our lines. | while + were + -ing; the main action in the past simple.
+The ___ decides how the actors should play each scene. | director | producer ;; direction ;; directing | The director guides the actors and the camera. | đạo diễn
+The ___ finds the money for the movie and manages the budget. | producer | director ;; production ;; product | The producer organizes money and business. | nhà sản xuất
+A ___ designs the clothes the actors wear. | costume designer | makeup artist ;; sound mixer ;; script writer | Costumes = the clothes in a film. | nhà thiết kế phục trang
+A ___ shows real events and real people. | documentary | feature film ;; comedy ;; drama | A documentary is about real life. | phim tài liệu
+The actors must learn their ___ before filming starts. | lines | line ;; lyrics ;; letters | "Learn your lines" = learn the words you say. | lời thoại
+The ___ writes the story and the dialogue. | script writer | cinematographer ;; camera operator ;; sound mixer | The script is the written story. | người viết kịch bản
+We had to do twelve ___ of that scene before the director was happy. | takes | takings ;; take ;; took | A "take" = one recording of a scene. Plural → takes. | lần quay
+The movie won first prize at a film ___. | festival | festive ;; festivity ;; festivals | "A" + singular: a film festival. | liên hoan
+Old movies were recorded on film ___. | reels | reals ;; real ;; wheels | "Film reels" = rolls of film. | cuộn phim
+___ the scenes, the crew works very hard. | Behind | Beyond ;; Below ;; Between | "Behind the scenes" = what the audience doesn't see. | hậu trường
+The ___ mixes the voices, music and sound effects. | sound mixer | sound mixture ;; sound mixing ;; sound mix | A person: the sound mixer. | kỹ thuật viên hòa âm
+The film school is on a beautiful ___ near the river. | campus | camp ;; compass ;; campuses | "Campus" = the grounds of a college. | khuôn viên trường
+After shooting, the ___ process can take months. | editing | edition ;; editor ;; edits | The editing process = cutting and joining the scenes. | dựng phim

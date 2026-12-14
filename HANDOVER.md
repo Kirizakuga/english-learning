@@ -207,3 +207,22 @@ sentence with ___ | answer | distractor ;; distractor ;; distractor | explanatio
 - The bank holds 5,407 questions built from **539 hand-written source sentences** (about 12 per topic). Each sentence is tested in up to 10 ways (5 kinds, plus name variants). That's why the frame-spacing rule matters.
 - Explanations are deliberately short (one line). The visual lesson carries the teaching.
 - A few items test "best answer in context", for example articles and modals of deduction. That's why `~` distractors are kept out of the standalone `judge`/`fix` kinds.
+
+---
+
+## 11. Coursebook track (Intermediate 2 Units 1–10, Intermediate 3 Units 1–5)
+
+Added at the user's request so the app also covers their English-centre coursebook. It is a second **track** next to the IELTS map: the home screen has a switch (IELTS grammar / Coursebook), and every session stays inside one track (`opts.track` on `Session`, `weakest(state, bank, n, track)`). Each unit is one topic (`i2-01` … `i2-10`, `i3-01` … `i3-05`, bands 5 and 6, `"track": "course"`).
+
+Source files: `source/course_i2.txt`, `source/course_i3.txt`. Same format as the bank files, plus:
+
+```
+? Grammar point in words              → topic.grammar (shown on the tile and lesson)
+! Label: phrase ;; phrase             → topic.say (Useful phrases box)
+% word | part of speech | Vietnamese  → topic.words (Vocabulary list) + generated questions
+sentence | answer | d ;; d ;; d | explanation | cue     ← the 5th field is the typed cue (no cues.txt line needed)
+```
+
+Each `%` word becomes its own frame (`<unit>-wNN`) with up to three questions: English → Vietnamese, Vietnamese → English (both `choose`, with a `label` the app shows instead of "Fill the gap"), and a typed answer with a first-letter cue (skipped for entries with `/` or `(`, prefixes, or answers over 26 characters). Distractors come from the same unit, same part of speech first.
+
+The course topics are appended after band 4, so the IELTS question ids and order are unchanged.

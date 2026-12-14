@@ -102,8 +102,10 @@ test('20-question topic session: every frame once before repeats, repeats ≥ 8 
     const s = new E.Session(bank, E.emptyState(), { mode: 'topic', topic: tp.id, clock, rng });
     assert.strictEqual(run(s, 25, clock, rng, 0.7), 20, tp.id + ' did not give 20 questions');
     const frames = bank.framesOf[tp.id];
-    const firstN = s.history.slice(0, frames.length).map(h => h.frame);
-    assert.strictEqual(new Set(firstN).size, frames.length, tp.id + ': a frame repeated before all were used');
+    // Coursebook units have more frames than one session; then no frame may repeat at all.
+    const n = Math.min(frames.length, 20);
+    const firstN = s.history.slice(0, n).map(h => h.frame);
+    assert.strictEqual(new Set(firstN).size, n, tp.id + ': a frame repeated before all were used');
     checkSession(s, 8);
     const kinds = new Set(s.history.map(h => h.kind));
     const avail = new Set(bank.byTopic[tp.id].map(q => q.kind));
@@ -217,6 +219,35 @@ test('sync document round-trips and stays small', () => {
 test('every typed question has a cue in brackets', () => {
   // Some cues equal the answer by design: the base form is the right form ("I'd rather ___ (stay)").
   questions.filter(q => q.kind === 'type').forEach(q => assert(q.cue && q.cue.trim(), q.id + ': no cue'));
+});
+
+test('sessions stay inside their track (IELTS map vs coursebook)', () => {
+  const course = new Set(E.trackTopics(bank, 'course').map(t => t.id));
+  assert.strictEqual(course.size, 15, 'expected 15 coursebook units');
+  assert.strictEqual(E.trackTopics(bank, 'ielts').length, 44, 'expected 44 IELTS topics');
+  ['ielts', 'course'].forEach((track, k) => {
+    const rng = E.mulberry32(40 + k), clock = fakeClock(Date.UTC(2026, 0, 10), 12000);
+    const state = E.emptyState();
+    const s = new E.Session(bank, state, { mode: 'main', track, clock, rng });
+    run(s, 200, clock, rng, 0.6);
+    checkSession(s, E.MIXED_GAP);
+    s.history.forEach(h => assert.strictEqual(course.has(h.topic), track === 'course', track + ' session served ' + h.topic));
+    E.weakest(state, bank, 3, track).forEach(w => assert.strictEqual(course.has(w.id), track === 'course', 'weakest crossed tracks'));
+  });
+  // A topic session takes its track from the topic.
+  assert.strictEqual(new E.Session(bank, E.emptyState(), { mode: 'topic', topic: 'i3-05' }).track, 'course');
+});
+
+test('coursebook: every glossary word has meaning questions both ways', () => {
+  E.trackTopics(bank, 'course').forEach(t => {
+    assert(t.words && t.words.length >= 20, t.id + ': vocabulary list missing');
+    t.words.forEach((w, i) => {
+      const frame = bank.byFrame[t.id + '-w' + String(i + 1).padStart(2, '0')];
+      assert(frame && frame.length >= 2, t.id + ': no questions for ' + w.en);
+      const meaning = frame.find(q => q.id.endsWith('-meaning'));
+      assert.strictEqual(meaning.options[meaning.answer], w.vi);
+    });
+  });
 });
 
 console.log(`\n${passed} passed`);

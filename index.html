@@ -210,6 +210,28 @@ a { color: inherit; }
 
 .tip { max-width: 58ch; padding: 16px 18px; background: var(--panel); border-radius: 10px; color: var(--ink); }
 .tip b { display: block; font-size: .8125rem; font-weight: 500; color: var(--muted); margin-bottom: 4px; }
+/* coursebook: track switch, unit grammar line, phrases, vocabulary */
+.tracks { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 28px; }
+.track-btn {
+  display: grid; gap: 2px; text-align: left; min-height: 56px; padding: 10px 14px; cursor: pointer;
+  font: inherit; color: var(--muted); background: none; border: 1px solid var(--line); border-radius: 10px;
+}
+.track-btn b { font-weight: 500; color: var(--ink); }
+.track-btn span { font-size: .8125rem; }
+.track-btn[aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.track-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.tile-gram { grid-column: 1; font-size: .875rem; line-height: 1.4; }
+.lesson-gram { font-size: 1.0625rem; font-weight: 500; color: var(--accent); }
+.say { display: grid; gap: 16px; }
+.say-group b { display: block; font-size: .8125rem; font-weight: 500; color: var(--muted); margin-bottom: 4px; }
+.say-group ul { margin: 0; padding-left: 18px; display: grid; gap: 2px; }
+.vocab { display: grid; gap: 8px; }
+.words { display: grid; margin: 0; column-gap: 32px; }
+@media (min-width: 720px) { .words { grid-template-columns: 1fr 1fr; } }
+.word { display: grid; gap: 2px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.word dt { font-weight: 500; }
+.word dt small { font-weight: 400; color: var(--faint); font-size: .75rem; }
+.word dd { margin: 0; color: var(--muted); font-size: .9375rem; }
 .lesson-actions { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
 .lesson-actions p { color: var(--muted); font-size: .875rem; }
 

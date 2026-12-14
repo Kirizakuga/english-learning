@@ -149,10 +149,18 @@
       .sort(function (a, b) { return a.due - b.due; });
   }
 
+  /* Topics belong to a track: 'ielts' (the Band 9 grammar map) or 'course'
+   * (the Intermediate 2–3 coursebook units). Sessions stay inside one track. */
+  function trackOf(t) { return (t && t.track) || 'ielts'; }
+  function trackTopics(bank, track) {
+    track = track || 'ielts';
+    return bank.topics.filter(function (t) { return trackOf(t) === track; });
+  }
+
   /* §6 weakest topics, with the user's priority topics boosted until Practised. */
-  function weakest(state, bank, n) {
-    var scored = [];
-    bank.topics.forEach(function (tp) {
+  function weakest(state, bank, n, track) {
+    var scored = [], topics = trackTopics(bank, track);
+    topics.forEach(function (tp) {
       var lvl = levelOf(state, tp.id);
       var prio = PRIORITY.indexOf(tp.id) >= 0 && lvl < 2;
       var t = state.topics[tp.id];
@@ -161,8 +169,8 @@
     });
     scored.sort(function (a, b) { return a.score - b.score; });
     var out = scored.slice(0, n);
-    for (var i = 0; out.length < n && i < bank.topics.length; i++) {
-      var id = bank.topics[i].id;
+    for (var i = 0; out.length < n && i < topics.length; i++) {
+      var id = topics[i].id;
       if (levelOf(state, id) === 0 && !out.some(function (o) { return o.id === id; })) out.push({ id: id, score: 1, why: 'new' });
     }
     return out;
@@ -348,6 +356,11 @@
     this.done = false;
     var self = this;
     bank.topics.forEach(function (t) { self.levelStart[t.id] = levelOf(state, t.id); });
+    this.track = opts.track || (opts.topic && bank.topic[opts.topic] ? trackOf(bank.topic[opts.topic]) : 'ielts');
+    this.topics = trackTopics(bank, this.track);
+    this.all = this.topicPool(this.topics.map(function (t) { return t.id; }));
+    var inTrack = {};
+    this.topics.forEach(function (t) { inTrack[t.id] = 1; });
 
     if (this.mode === 'topic') {
       this.topicId = opts.topic;
@@ -358,10 +371,10 @@
       this.phases = [{ key: 'review', label: 'Review', count: this.queue.length }];
     } else if (this.mode === 'mixed') {
       this.phases = [{ key: 'mixed', label: 'Mixed', count: opts.count || 300 }];
-      this.focus = weakest(state, bank, 2).map(function (w) { return w.id; });
+      this.focus = weakest(state, bank, 2, this.track).map(function (w) { return w.id; });
     } else {
-      this.focus = opts.focus || weakest(state, bank, 2).map(function (w) { return w.id; });
-      this.queue = reviewList(state, this.clock(), true);
+      this.focus = opts.focus || weakest(state, bank, 2, this.track).map(function (w) { return w.id; });
+      this.queue = reviewList(state, this.clock(), true).filter(function (r) { return inTrack[r.topic]; });
       this.phases = [
         { key: 'warm', label: 'Warm-up', minutes: 5, max: 20 },
         { key: 'focus', label: 'Focus', minutes: 15 },
@@ -497,12 +510,12 @@
   Session.prototype.mixedTopics = function () {
     var state = this.state, ids = [], seen = {};
     function add(id) { if (!seen[id]) { seen[id] = 1; ids.push(id); } }
-    this.bank.topics.forEach(function (t) { var l = levelOf(state, t.id); if (l === 1 || l === 2) add(t.id); });
+    this.topics.forEach(function (t) { var l = levelOf(state, t.id); if (l === 1 || l === 2) add(t.id); });
     (this.focus || []).forEach(add);
     // Keep at least ~4 topics so frame spacing has room; add started, then next new topics.
     var self = this;
-    this.bank.topics.forEach(function (t) { if (ids.length < 4 && levelOf(state, t.id) > 0) add(t.id); });
-    this.bank.topics.forEach(function (t) { if (ids.length < 4 && t.band <= self.focusBand) add(t.id); });
+    this.topics.forEach(function (t) { if (ids.length < 4 && levelOf(state, t.id) > 0) add(t.id); });
+    this.topics.forEach(function (t) { if (ids.length < 4 && t.band <= self.focusBand) add(t.id); });
     return ids;
   };
 
@@ -513,7 +526,7 @@
     else if (this.history.length >= this.target) this.done = true;
     if (this.done) return null;
 
-    var p = this.phase(), q = null, isReview = false, all = this.bank.questions;
+    var p = this.phase(), q = null, isReview = false, all = this.all;
     if (p.key === 'topic') {
       var nFrames = (this.bank.framesOf[this.topicId] || []).length;
       q = this.pickChain([this.bank.byTopic[this.topicId]], Math.min(TOPIC_GAP, Math.max(1, nFrames - 1)), true);
@@ -538,7 +551,7 @@
       q = this.pickChain([this.topicPool(this.mixedTopics()), all], MIXED_GAP, false);
     } else if (p.key === 'boss') {
       var band = this.focusBand;
-      var bossTopics = this.bank.topics.filter(function (t) { return t.band >= band; }).map(function (t) { return t.id; });
+      var bossTopics = this.topics.filter(function (t) { return t.band >= band; }).map(function (t) { return t.id; });
       q = this.pickChain([this.topicPool(bossTopics), all], MIXED_GAP, false);
     }
     if (!q) { this.done = true; return null; }
@@ -609,7 +622,7 @@
     KINDS: KINDS, LEVEL_NAMES: LEVEL_NAMES, PRIORITY: PRIORITY, DAY: DAY, MIXED_GAP: MIXED_GAP, TOPIC_GAP: TOPIC_GAP,
     createBank: createBank, emptyState: emptyState, normaliseState: normaliseState,
     topicStats: topicStats, acc20: acc20, kindsNeeded: kindsNeeded, rawLevel: rawLevel, levelOf: levelOf, masteryProgress: masteryProgress,
-    record: record, reviewList: reviewList, weakest: weakest, streak: streak, dayKey: dayKey,
+    record: record, reviewList: reviewList, weakest: weakest, trackOf: trackOf, trackTopics: trackTopics, streak: streak, dayKey: dayKey,
     normaliseAnswer: normaliseAnswer, present: present, grade: grade, correctSentence: correctSentence,
     Session: Session, mulberry32: mulberry32,
     mergeStates: mergeStates, packSeen: packSeen, unpackSeen: unpackSeen, toRemote: toRemote, fromRemote: fromRemote
